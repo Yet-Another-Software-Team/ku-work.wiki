@@ -1,1 +1,3 @@
-Welcome to the ku-work wiki!
+## Project Documents
+- [Vision and Scope]()
+- [Project Plan](./ProjectPlan)
