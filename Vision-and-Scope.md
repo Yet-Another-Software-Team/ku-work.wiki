@@ -63,5 +63,3 @@ To create a user-friendly job board specifically for KU students that connects t
 - **Phase 3**: Testing and Deployment (.5 month) - $200,000
 - **Total Estimated Cost**: ฿1,000,000
 - **Total Estimated Timeline**: 3 months
-
-This document outlines the vision and scope necessary for the development of the job board tailored for KU students, enabling a streamlined connection between talent and opportunity.
