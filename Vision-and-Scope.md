@@ -17,7 +17,7 @@ This project aims to create a centralized job board website that facilitates job
 ### 1.3 Users or Customers
 - **Companies**: Looking to post job openings and internships.
 - **KU Students**: Specifically software and computer engineering students who want to find job opportunities.
-- **KU Stuff**: See jobs opportunities that company posted for students, but can not apply for one.
+- **KU Staff**: Exploring the job posted by companies and assessing the needs of job market.
 - **Admins**: Manage the platform, ensuring that only appropriate job postings are visible.
 
 ### 1.4 Existing Solutions and Opportunity
@@ -29,12 +29,15 @@ Current job boards like JobsDB do not filter opportunities specifically for KU s
 To create a user-friendly job board specifically for KU students that connect them with internship and job opportunities, while providing companies with a streamlined process for posting jobs and managing applications.
 
 ### 2.2 Major Features
-- Job posting functionality for companies.
-- Application dashboard for HR to manage applications.
-- Email notifications for new applications.
-- Admin functionality to approve or disapprove job posts.
-- Company branding options (custom logos and banners).
-- Student verification process via Kasetsart email(@ku.th email).
+- Job posting and managing for companies.
+- Dashboard for companies' HR to manage application of job posted on the site.
+- Email notification for new applications (companies).
+- Company branding and Job post customization (Logo and Job banner).
+- Account verification process for Student and University Staff.
+- Admin dashboard for account verification and managing job posts.
+- Student job application with essential document attachment.
+- Student profile (stored essential data i.e., Name, Picture, Occupation, Contacts)
+- Email notification for students for application status update (reject/approve)
 
 ### 2.3 Features That Will Not Be Developed
 - Chat functionality between students and companies.
