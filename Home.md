@@ -1,3 +1,3 @@
 ## Project Documents
-- [Vision and Scope]()
+- [[Vision and Scope]]
 - [Project Plan](./ProjectPlan)
