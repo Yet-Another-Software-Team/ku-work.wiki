@@ -8,23 +8,25 @@ This project aims to create a centralized job board website that facilitates job
 ### 1.2 Stakeholders and Their Needs
 
 | Stakeholder   | Major Interests                                     | Value                                              |
-|---------------|----------------------------------------------------|----------------------------------------------------|
+|---------------|-----------------------------------------------------|----------------------------------------------------|
 | Companies     | Access to KU talent, streamline application process | Ability to post jobs, manage applications, and hire talent quickly |
-| KU Students    | Find relevant job and internship opportunities     | Centralized access to job postings and easy application process |
-| Admins        | Maintain quality and relevance of job postings     | Control over job posts, user verification, and spam prevention |
+| KU Students   | Find relevant job and internship opportunities      | Centralized access to job postings and easy application process    |
+| KU Staff      | Look into job posted by companies                   | Ability to evaluate current job market                             |
+| Admins        | Maintain quality and relevance of job postings      | Control over job posts, user verification, and spam prevention     |
 
 ### 1.3 Users or Customers
 - **Companies**: Looking to post job openings and internships.
 - **KU Students**: Specifically software and computer engineering students who want to find job opportunities.
+- **KU Stuff**: See jobs opportunities that company posted for students, but can not apply for one.
 - **Admins**: Manage the platform, ensuring that only appropriate job postings are visible.
 
 ### 1.4 Existing Solutions and Opportunity
-Current job boards like JobDB do not filter opportunities specifically for KU students, leading to missed connections. This platform provides an opportunity to create a tailored job board that meets the specific needs of KU students while also allowing companies to target their job postings effectively.
+Current job boards like JobsDB do not filter opportunities specifically for KU students, leading to missed connections. This platform provides an opportunity to create a tailored job board that meets the specific needs of KU students while also allowing companies to target their job postings effectively.
 
 ## 2. Vision of the Solution
 
 ### 2.1 Vision Statement
-To create a user-friendly job board specifically for KU students that connects them with internship and job opportunities while providing companies with a streamlined process for posting jobs and managing applications.
+To create a user-friendly job board specifically for KU students that connect them with internship and job opportunities, while providing companies with a streamlined process for posting jobs and managing applications.
 
 ### 2.2 Major Features
 - Job posting functionality for companies.
@@ -32,7 +34,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - Email notifications for new applications.
 - Admin functionality to approve or disapprove job posts.
 - Company branding options (custom logos and banners).
-- Student verification process via Kasetsart email.
+- Student verification process via Kasetsart email(@ku.th email).
 
 ### 2.3 Features That Will Not Be Developed
 - Chat functionality between students and companies.
@@ -55,11 +57,11 @@ To create a user-friendly job board specifically for KU students that connects t
 ## 4. Basic Domain Model
 - **Users**: Companies, KU Students, Admins
 - **Jobs**: Job postings including details like title, description, and company branding.
-- **Applications**: Submissions by students including their transcripts and contact information.
+- **Applications**: Submissions by students, including their transcripts and contact information.
 
 ## 5. Estimated Timeline and Pricing
-- **Phase 1**: Requirements Gathering and Design (.5 month) - ฿200,000
+- **Phase 1**: Requirements Gathering and Design (0.5 month) - ฿200,000
 - **Phase 2**: Development of Core Features (2 months) - ฿600,000
-- **Phase 3**: Testing and Deployment (.5 month) - $200,000
+- **Phase 3**: Testing and Deployment (0.5 month) - ฿200,000
 - **Total Estimated Cost**: ฿1,000,000
 - **Total Estimated Timeline**: 3 months
