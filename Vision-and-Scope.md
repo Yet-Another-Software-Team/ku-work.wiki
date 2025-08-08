@@ -21,7 +21,7 @@ This project aims to create a centralized job board website that facilitates job
 - **Admins**: Manage the platform, ensuring that only appropriate job postings are visible.
 
 ### 1.4 Existing Solutions and Opportunity
-Current job boards like JobsDB do not filter opportunities specifically for KU students, leading to missed connections. This platform provides an opportunity to create a tailored job board that meets the specific needs of KU students while also allowing companies to target their job postings effectively.
+Current job boards like JobsDB do not filter opportunities specifically for KU students, leading to missed connections. This platform provides an opportunity to create a tailored job board that meets the specific needs of KU students, while also allowing companies to target their job postings effectively.
 
 ## 2. Vision of the Solution
 
@@ -57,7 +57,7 @@ To create a user-friendly job board specifically for KU students that connect th
 | US2 | As a KU student, I want to apply for jobs so that I can find internships.  | Application submitted successfully, and confirmation received. |
 | US3 | As an admin, I want to approve job postings so that only relevant jobs are shown. | Admin can approve or disapprove job postings.                |
 | US4 | As an HR, I want to manage applications so that I can track candidates easily. | Applications appear in the HR dashboard with notifications.   |
-| US5 | As an KU Staff, I want to see the current job trends to see actual needs in industry | Allow KU Staff to register and explore the job post. |
+| US5 | As a KU Staff, I want to see the current job trends to see actual needs in industry | Allow KU Staff to register and explore the job post. |
 
 ## 4. Basic Domain Model
 - **Users**: Companies, KU Students, Admins
@@ -69,4 +69,4 @@ To create a user-friendly job board specifically for KU students that connect th
 - **Phase 2**: Development of Core Features (2 months) - ฿600,000
 - **Phase 3**: Testing and Deployment (0.5 month) - ฿200,000
 - **Total Estimated Cost**: ฿1,000,000
-- **Total Estimated Timeline**: 3 months
+- **Total Estimated Timeline**: 3 months.
