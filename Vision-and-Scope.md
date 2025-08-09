@@ -31,7 +31,7 @@ To create a user-friendly job board specifically for KU students that connects t
 ### 2.2 Major Features
 - Job posting and post management for companies.
 - All job posts must be manually approved by an Admin before they are published.
-- Job searching and filtering(Type, Location, Experience Level).
+- Job searching and filtering (Type, Location, Experience Level).
 - Dashboard for companies' HR to manage applications for jobs posted on the site.
 - Email notification for new applications (companies).
 - Company branding and Job post customization (Logo and Job banner).
