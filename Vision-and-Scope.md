@@ -3,20 +3,20 @@
 ## 1. Problem Statement
 
 ### 1.1 Background
-This project aims to create a centralized job board website that facilitates job postings from companies specifically for Kasetsart University (KU) students and alumni in the field of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE) majors. Currently, the connection between companies and students is fragmented, limiting students' access to internships and job opportunities. This platform will streamline the job application process and enhance visibility for companies seeking to tap into KU talent.
+This project aims to create a job board website that makes it easier for companies to connect with talented students and alumni from Kasetsart University (KU) students and alumni in the field of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE) majors. Currently, the connection between companies and students is weak, limiting students' access to internships and job opportunities. This platform will improve the job-seeking experience for KU students/alumni and give companies opportunities to seek talent from the SKE and CPE programs directly.
 
 ### 1.2 Stakeholders and Their Needs
 
 | Stakeholder   | Major Interests                                     | Value                                              |
 |---------------|-----------------------------------------------------|----------------------------------------------------|
-| Companies     | Access to KU talent, streamline application process | Ability to post jobs, manage applications, and hire talent quickly |
-| KU Students/Alumni | Find relevant job and internship opportunities      | Centralized access to job postings and easy application process    |
+| Companies     | Access to KU talent, centralized application process| Ability to post jobs, manage applications, and hire talent quickly |
+| KU Students/Alumni | Find relevant job and internship opportunities | Access to job postings and an easy application process targeted at KU talent    |
 | KU Staff      | Look into job posted by companies                   | Ability to evaluate current job market                             |
 | System Admins | Maintain quality and relevance of job postings      | Control over job posts, user verification, and spam prevention     |
 
 ### 1.3 Users
 - **Companies**: Looking to post job openings and internships.
-- **KU Students/Alumni**: Specifically, software and computer engineering students who want to find job opportunities.
+- **KU Students/Alumni**: Specifically, software and knowledge engineering and computer engineering students/alumni who want to find job opportunities.
 - **KU Staff**: Exploring the job postings by companies and assessing the needs of the job market.
 - **System Admins**: Manage the platform, ensuring that only appropriate job postings are visible.
 
@@ -26,12 +26,12 @@ Current job boards like JobsDB do not filter opportunities specifically for KU s
 ## 2. Vision of the Solution
 
 ### 2.1 Vision Statement
-To create a user-friendly job board specifically for KU students that connects them with internship and job opportunities, while providing companies with a streamlined process for posting jobs and managing applications.
+To create a user-friendly job board specifically for KU students that connects them with internship and job opportunities, while providing companies with a centralized process for posting jobs and managing applications.
 
 ### 2.2 Major Features
 - Job posting and post management for companies.
-- All job posts must be manually approved by an Admin before they are published
-- Job searching and filtering(Type, Location, Experience Level).
+- All job posts must be manually approved by an Admin before they are published.
+- Job searching and filtering (Type, Location, Experience Level).
 - Dashboard for companies' HR to manage applications for jobs posted on the site.
 - Email notification for new applications (companies).
 - Company branding and Job post customization (Logo and Job banner).
@@ -39,17 +39,17 @@ To create a user-friendly job board specifically for KU students that connects t
 - Admin dashboard for verifying accounts and approving/disapproving job posts.
 - Admin dashboard for account verification and managing job posts.
 - Student/Alumni job application with essential document attachment.
-- Student/Alumni profile (stored essential data including Name, Picture, Occupation, Contacts, Social Account(i.e., LinkedIn, GitHub)
-- Email notification for students for application status update (reject/approve)
-- University Staff Account (with @ku.th Gmail) with minimal profile details
-- Google OAuth2 to register Student and University Staff (requires manual data input to fully register)
+- Student/Alumni profile (stored essential data including Name, Picture, Occupation, Contacts, Social Account (i.e., LinkedIn, GitHub).
+- Email notification for students for application status update (reject/approve).
+- University Staff Account (with @ku.th Gmail) with minimal profile details.
+- Google OAuth2 to register Student and University Staff (requires manual data input to fully register).
 - Bot/Spamming Preventions.
 
 ### 2.3 Features That Will Not Be Developed
 - Chat functionality between students and companies.
 - Custom application forms beyond standard submission.
 - Verification for companies posting jobs.
-- Automatic verification for companies posting jobs (all posts are subject to admin approval)
+- Automatic verification for companies posting jobs (all posts are subject to admin approval).
 
 ### 2.4 Assumptions and Risks
 - Assumption: The Admin team will have the capacity to manually review and approve all job posts and user registrations in a timely manner.
@@ -121,7 +121,7 @@ To create a user-friendly job board specifically for KU students that connects t
 
 
 ## 4. Basic Domain Model
-- **Users**: Companies, KU Students/Alumni, Admins
+- **Users**: Companies, KU Students/Alumni, Admins.
 - **Jobs**: Job postings including details like title, description, and company branding.
 - **Applications**: Submissions by students, including their transcripts and contact information.
 
