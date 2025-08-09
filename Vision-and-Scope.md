@@ -3,7 +3,7 @@
 ## 1. Problem Statement
 
 ### 1.1 Background
-This project aims to create a centralized job board website that facilitates job postings from companies specifically for Kasetsart University (KU) students, particularly in the software and computer engineering fields. Currently, the connection between companies and students is fragmented, limiting students' access to internship and job opportunities. This platform will streamline the job application process and enhance visibility for companies seeking to tap into KU talent.
+This project aims to create a centralized job board website that facilitates job postings from companies specifically for Kasetsart University (KU) students, particularly in the software and computer engineering fields. Currently, the connection between companies and students is fragmented, limiting students' access to internships and job opportunities. This platform will streamline the job application process and enhance visibility for companies seeking to tap into KU talent.
 
 ### 1.2 Stakeholders and Their Needs
 
@@ -16,8 +16,8 @@ This project aims to create a centralized job board website that facilitates job
 
 ### 1.3 Users
 - **Companies**: Looking to post job openings and internships.
-- **KU Students**: Specifically software and computer engineering students who want to find job opportunities.
-- **KU Staff**: Exploring the job posted by companies and assessing the needs of job market.
+- **KU Students**: Specifically, software and computer engineering students who want to find job opportunities.
+- **KU Staff**: Exploring the job postings by companies and assessing the needs of the job market.
 - **Admins**: Manage the platform, ensuring that only appropriate job postings are visible.
 
 ### 1.4 Existing Solutions and Opportunity
@@ -53,29 +53,68 @@ To create a user-friendly job board specifically for KU students that connects t
 
 ## 3. User Stories
 
-| ID  | User Story                                                                  
-      | Acceptance Criteria                                               |
-|-----|-----------------------------------------------------------------------------|-------------------------------------------------------------------|
-|US1  | As a company HR representative, I want to post and manage job openings easily, so that I can attract and receive applications from KU students. 
-      | Job is posted and visible after admin approval. HR can edit and remove their job posts. |
-|US2  | As a KU student, I want to search and apply for job and internship opportunities so that I can secure a position that fits my career goals.
-      | Student can apply to job posts with the required documents and receive status update notifications. |
-|US3  | As a company HR representative, I want to view and manage applications for my job posting so that I can track and/or contact each candidate.
-      | HR can access a dashboard showing applications for their jobs and can update the application status (approve/reject). |
-|US4 | As a company HR representative, I want to see the essential details of student applicants, so that I can make informed decisions. 
-      | HR can view the applied student's profile, attached documents (i.e., Resume, Transcript), and contact information from their application dashboard. |
-|US5  | As a KU staff member, I want to browse available job postings, so that I can assess current industry needs and better advise students on their career path.
-      | KU staff with a @ku.th email can register and view job postings without the ability to apply. |
-|US6 | As a KU student, I want to register and create a profile so that the Company I apply for knows who I am. 
-      | Student can register using Google OAuth2 with a @ku.th email and input additional profile details. |
-|US7 | As a KU student, I want to be notified of application status changes, so that I am aware of the outcome of my applications. 
-      | Student receives an email notification when their application status is updated by the company (approved, rejected). |
-|US8 | As a KU student, I want to filter job listing by criteria such as type, location, and/or experience level so I can find jobs that are fit to me.|
-      | Search results can be filtered by job type(Full-time, Part-time, Internship), location (Onsite, Work from Home, Hybrid), and experience level | 
-|US9| As a system admin, I want to verify student and staff accounts, so that I can ensure only authorized users with correct information can access the platform's features. |
-      | System admin can view list of newly registered users and approve or reject their accounts after reviewing their details. |
-|US10  | As a system admin, I want to review and approve new job postings, so that I can ensure the quality and relevance of the jobs displayed on the platform.
-      | System admin can approve or disapprove a job posting, and the status is updated on the platform. |
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>User Story</th>
+      <th>Acceptance Criteria</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>US1</td>
+      <td>As a company HR representative, I want to post and manage job openings easily, so that I can attract and receive applications from KU students.</td>
+      <td>Job is posted and visible after admin approval. HR can edit and remove their job posts.</td>
+    </tr>
+    <tr>
+      <td>US2</td>
+      <td>As a KU student, I want to search and apply for job and internship opportunities so that I can secure a position that fits my career goals.</td>
+      <td>Student can apply to job posts with the required documents and receive status update notifications.</td>
+    </tr>
+    <tr>
+      <td>US3</td>
+      <td>As a company HR representative, I want to view and manage applications for my job posting so that I can track and/or contact each candidate.</td>
+      <td>HR can access a dashboard showing applications for their jobs and can update the application status (approve/reject).</td>
+    </tr>
+    <tr>
+      <td>US4</td>
+      <td>As a company HR representative, I want to see the essential details of student applicants, so that I can make informed decisions.</td>
+      <td>HR can view the applied student's profile, attached documents (i.e., Resume, Transcript), and contact information from their application dashboard.</td>
+    </tr>
+    <tr>
+      <td>US5</td>
+      <td>As a KU staff member, I want to browse available job postings, so that I can assess current industry needs and better advise students on their career path.</td>
+      <td>KU staff with a @ku.th email can register and view job postings without the ability to apply.</td>
+    </tr>
+    <tr>
+      <td>US6</td>
+      <td>As a KU student, I want to register and create a profile so that the Company I apply for knows who I am.</td>
+      <td>Student can register using Google OAuth2 with a @ku.th email and input additional profile details.</td>
+    </tr>
+    <tr>
+      <td>US7</td>
+      <td>As a KU student, I want to be notified of application status changes, so that I am aware of the outcome of my applications.</td>
+      <td>Student receives an email notification when their application status is updated by the company (approved, rejected).</td>
+    </tr>
+    <tr>
+      <td>US8</td>
+      <td>As a KU student, I want to filter job listings by criteria such as type, location, and/or experience level so I can find jobs that fit me.</td>
+      <td>Search results can be filtered by job type (Full-time, Part-time, Internship), location (Onsite, Work from Home, Hybrid), and experience level.</td>
+    </tr>
+    <tr>
+      <td>US9</td>
+      <td>As a system admin, I want to verify student and staff accounts, so that I can ensure only authorized users with correct information can access the platform's features.</td>
+      <td>System admin can view a list of newly registered users and approve or reject their accounts after reviewing their details.</td>
+    </tr>
+    <tr>
+      <td>US10</td>
+      <td>As a system admin, I want to review and approve new job postings, so that I can ensure the quality and relevance of the jobs displayed on the platform.</td>
+      <td>System admin can approve or disapprove a job posting, and the status is updated on the platform.</td>
+    </tr>
+  </tbody>
+</table>
+
 
 ## 4. Basic Domain Model
 - **Users**: Companies, KU Students, Admins
