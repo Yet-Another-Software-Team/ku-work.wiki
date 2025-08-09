@@ -26,19 +26,21 @@ Current job boards like JobsDB do not filter opportunities specifically for KU s
 ## 2. Vision of the Solution
 
 ### 2.1 Vision Statement
-To create a user-friendly job board specifically for KU students that connect them with internship and job opportunities, while providing companies with a streamlined process for posting jobs and managing applications.
+To create a user-friendly job board specifically for KU students that connects them with internship and job opportunities, while providing companies with a streamlined process for posting jobs and managing applications.
 
 ### 2.2 Major Features
-- Job posting and managing for companies.
-- Dashboard for companies' HR to manage application of job posted on the site.
+- Job posting and post management for companies.
+- Job searching and filtering(Type, Location, Experience Level).
+- Dashboard for companies' HR to manage applications for jobs posted on the site.
 - Email notification for new applications (companies).
 - Company branding and Job post customization (Logo and Job banner).
-- Account verification process for Student and University Staff.
+- Account verification process for students and University Staff.
 - Admin dashboard for account verification and managing job posts.
 - Student job application with essential document attachment.
-- Student profile (stored essential data i.e., Name, Picture, Occupation, Contacts)
+- Student profile (stored essential data including Name, Picture, Occupation, Contacts, Social Account(i.e., LinkedIn, GitHub))
 - Email notification for students for application status update (reject/approve)
-- University Staff Account (with @ku.th Gmail) with minimal profile detail
+- University Staff Account (with @ku.th Gmail) with minimal profile details
+- Google OAuth2 to register Student and University Staff (requires manual data input to fully register)
 
 ### 2.3 Features That Will Not Be Developed
 - Chat functionality between students and companies.
@@ -51,13 +53,13 @@ To create a user-friendly job board specifically for KU students that connect th
 
 ## 3. User Stories
 
-| ID  | User Story                                                                  | Acceptance Criteria                                            |
-|-----|-----------------------------------------------------------------------------|--------------------------------------------------------------|
-| US1 | As a company, I want to post job openings so that KU students can apply.   | Job is posted and visible to students after admin approval.   |
-| US2 | As a KU student, I want to apply for jobs so that I can find internships.  | Application submitted successfully, and confirmation received. |
-| US3 | As an admin, I want to approve job postings so that only relevant jobs are shown. | Admin can approve or disapprove job postings.                |
-| US4 | As an HR, I want to manage applications so that I can track candidates easily. | Applications appear in the HR dashboard with notifications.   |
-| US5 | As a KU Staff, I want to see the current job trends to see actual needs in industry | Allow KU Staff to register and explore the job post. |
+| ID  | User Story                                                                  | Acceptance Criteria                                               |
+|-----|-----------------------------------------------------------------------------|-------------------------------------------------------------------|
+| US1 | As a company, I want to post job openings so that KU students can apply.   | Job is posted and visible to students after admin approval.        |
+| US2 | As a KU student, I want to apply for jobs so that I can find internships.  | Application submitted successfully, and confirmation received.     |
+| US3 | As an admin, I want to approve job postings so that only relevant jobs are shown. | Admin can approve or disapprove job postings.               |
+| US4 | As an HR, I want to manage applications so that I can track candidates easily. | Applications appear in the HR dashboard with notifications.    |
+| US5 | As a KU Staff, I want to see the current job trends to see actual needs in the industry. | Allow KU Staff to register and explore the job post. |
 
 ## 4. Basic Domain Model
 - **Users**: Companies, KU Students, Admins
