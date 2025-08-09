@@ -49,7 +49,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - Chat functionality between students and companies.
 - Custom application forms beyond standard submission.
 - Verification for companies posting jobs.
-- Automatic verification for companies posting jobs (all posts are subject to admin approval)
+- Automatic verification for companies posting jobs (all posts are subject to admin approval).
 
 ### 2.4 Assumptions and Risks
 - Assumption: The Admin team will have the capacity to manually review and approve all job posts and user registrations in a timely manner.
