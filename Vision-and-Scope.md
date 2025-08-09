@@ -3,20 +3,20 @@
 ## 1. Problem Statement
 
 ### 1.1 Background
-This project aims to create a centralized job board website that facilitates job postings from companies specifically for Kasetsart University (KU) students and alumni in the field of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE) majors. Currently, the connection between companies and students is fragmented, limiting students' access to internships and job opportunities. This platform will streamline the job application process and enhance visibility for companies seeking to tap into KU talent.
+This project aims to create a job board website that makes it easier for companies to connect with talented students and alumni from Kasetsart University (KU) students and alumni in the field of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE) majors. Currently, the connection between companies and students is not strong, limiting students' access to internships and job opportunities. This platform will improve the job-seeking experience for KU students/alumni and give companies opportunities to seek talent from the SKE and CPE programs directly.
 
 ### 1.2 Stakeholders and Their Needs
 
 | Stakeholder   | Major Interests                                     | Value                                              |
 |---------------|-----------------------------------------------------|----------------------------------------------------|
-| Companies     | Access to KU talent, streamline application process | Ability to post jobs, manage applications, and hire talent quickly |
-| KU Students/Alumni | Find relevant job and internship opportunities      | Centralized access to job postings and easy application process    |
+| Companies     | Access to KU talent, centralized application process| Ability to post jobs, manage applications, and hire talent quickly |
+| KU Students/Alumni | Find relevant job and internship opportunities | Access to job postings and an easy application process targeted at KU talent    |
 | KU Staff      | Look into job posted by companies                   | Ability to evaluate current job market                             |
 | System Admins | Maintain quality and relevance of job postings      | Control over job posts, user verification, and spam prevention     |
 
 ### 1.3 Users
 - **Companies**: Looking to post job openings and internships.
-- **KU Students/Alumni**: Specifically, software and computer engineering students who want to find job opportunities.
+- **KU Students/Alumni**: Specifically, software and knowledge engineering and computer engineering students/alumni who want to find job opportunities.
 - **KU Staff**: Exploring the job postings by companies and assessing the needs of the job market.
 - **System Admins**: Manage the platform, ensuring that only appropriate job postings are visible.
 
@@ -26,7 +26,7 @@ Current job boards like JobsDB do not filter opportunities specifically for KU s
 ## 2. Vision of the Solution
 
 ### 2.1 Vision Statement
-To create a user-friendly job board specifically for KU students that connects them with internship and job opportunities, while providing companies with a streamlined process for posting jobs and managing applications.
+To create a user-friendly job board specifically for KU students that connects them with internship and job opportunities, while providing companies with a centralized process for posting jobs and managing applications.
 
 ### 2.2 Major Features
 - Job posting and post management for companies.
