@@ -121,7 +121,7 @@ To create a user-friendly job board specifically for KU students that connects t
 
 
 ## 4. Basic Domain Model
-- **Users**: Companies, KU Students/Alumni, Admins
+- **Users**: Companies, KU Students/Alumni, Admins.
 - **Jobs**: Job postings including details like title, description, and company branding.
 - **Applications**: Submissions by students, including their transcripts and contact information.
 
