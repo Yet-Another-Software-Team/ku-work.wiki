@@ -126,9 +126,9 @@ To create a user-friendly job board specifically for KU students that connects t
 - **Applications**: Submissions by students, including their transcripts and contact information.
 
 ## 5. Estimated Timeline and Pricing
-- **Phase 1**: Requirements Gathering and Design (0.5 month) - ฿200,000
-- **Phase 2**: Development of Core Features (2 months) - ฿600,000
-- **Phase 3**: Testing and Deployment (0.5 month) - ฿200,000
+- **Phase 1**: Requirements Gathering and Design (2 weeks) - ฿200,000
+- **Phase 2**: Development of Core Features (8 weeks) - ฿600,000
+- **Phase 3**: Testing and Deployment (2 weeks) - ฿200,000
 - **Total Estimated Cost**: ฿1,000,000
 - **Total Estimated Timeline**: 3 months.
 
