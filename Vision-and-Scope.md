@@ -28,7 +28,7 @@ Current job boards like JobsDB do not filter opportunities specifically for KU s
 ### 2.1 Vision Statement
 To create a user-friendly job board specifically for KU students that connects them with internship and job opportunities, while providing companies with a centralized process for posting jobs and managing applications.
 
-### 2.2 Major Features
+### 2.2 Features
 - Job posting and post management for companies.
 - All job posts must be manually approved by an Admin before they are published.
 - Job searching and filtering (Type, Location, Experience Level).
