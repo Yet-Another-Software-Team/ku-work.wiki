@@ -130,7 +130,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - **Phase 2**: Development of Core Features (8 weeks) - ฿600,000
 - **Phase 3**: Testing and Deployment (2 weeks) - ฿200,000
 - **Total Estimated Cost**: ฿1,000,000
-- **Total Estimated Timeline**: 3 months.
+- **Total Estimated Timeline**: 12 weeks.
 
 ## 6.Framework
 - Frontend: Vite + Vue3
