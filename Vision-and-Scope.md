@@ -54,7 +54,7 @@ To create a user-friendly job board specifically for KU students that connects t
 
 ### 2.4 Assumptions and Risks
 - Assumption: The Admin team will have the capacity to manually review and approve all job posts and user registrations in a timely manner.
-- Risk: Potential for spam and inappropriate job postings if the admin approval process is not effective. The verification of students for SKE/CPE students may require additional documents.
+- Risk: Potential for spam and inappropriate job postings if the admin approval process is not effective. Potential for impersonation of the company. The verification of students for SKE/CPE students may require additional documents.
 
 ## 3. User Stories
 
