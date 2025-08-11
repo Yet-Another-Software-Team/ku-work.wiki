@@ -44,7 +44,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - University Staff Account (with @ku.th Gmail) with minimal profile details.
 - Google OAuth2 to register Student and University Staff (requires manual data input to fully register).
 - Account registration form for KU student/alumnus/staff.
-- Bot/Spamming Preventions.
+- Bot/Spamming Preventions Mechanics.
 
 ### 2.3 Features That Will Not Be Developed
 - Chat functionality between students and companies.
