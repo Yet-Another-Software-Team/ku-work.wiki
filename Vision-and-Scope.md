@@ -30,7 +30,7 @@ To create a user-friendly job board specifically for KU students that connects t
 
 ### 2.2 Features
 - Job posting and post management for companies.
-- All job posts must be manually approved by an Admin before they are published.
+- An Admin must manually approve all job posts before they are published.
 - Job searching and filtering (Type, Location, Experience Level).
 - Dashboard for companies' HR to manage applications for jobs posted on the site.
 - Email notification for new applications (companies).
@@ -43,6 +43,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - Email notification for students for application status update (reject/approve).
 - University Staff Account (with @ku.th Gmail) with minimal profile details.
 - Google OAuth2 to register Student and University Staff (requires manual data input to fully register).
+- Account registration form for KU student/alumnus/staff.
 - Bot/Spamming Preventions.
 
 ### 2.3 Features That Will Not Be Developed
