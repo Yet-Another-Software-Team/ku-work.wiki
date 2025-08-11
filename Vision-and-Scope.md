@@ -3,7 +3,7 @@
 ## 1. Problem Statement
 
 ### 1.1 Background
-This project aims to create a job board website that makes it easier for companies to connect with talented students and alumni from Kasetsart University (KU) students and alumni in the field of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE) majors. Currently, the connection between companies and students is weak, limiting students' access to internships and job opportunities. This platform will improve the job-seeking experience for KU students/alumni and give companies opportunities to seek talent from the SKE and CPE programs directly.
+This project aims to create a job board website that makes it easier for companies to connect with talented students and alumni from Kasetsart University (KU) students and alumni in the fields of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE). Currently, the connection between companies and students is weak, limiting students' access to internships and job opportunities. This platform will improve the job-seeking experience for KU students/alumni and give companies opportunities to recruit talent from the SKE and CPE programs directly.
 
 ### 1.2 Stakeholders and Their Needs
 
@@ -137,16 +137,18 @@ To create a user-friendly job board specifically for KU students that connects t
 ![Use Case Diagram](./usecase-diagram.png)
 
 ## 6. Estimated Timeline and Pricing
-- **Phase 1**: Requirements Gathering and Design (2 weeks) - ฿200,000
-  - Specifying the requirements.
-  - Planning site structures.
-  - Creating design mockups.
+- **Phase 1**: Understanding Needs & Designing the Website (2 weeks) - ฿200,000
+  - Determine and understand each side's goals.
+  - Plan the site structure and user journey.
+  - Create visual mockups showing exactly how key pages will look.
 - **Phase 2**: Development of Core Features (8 weeks) - ฿600,000
-  - Develop the main pages and integrate essential features for the website.
-  - Ensure the look on computers, tablets, and mobile devices.
+  - Develop the main pages and integrate essential features for the website, such as job posting, search, filtering, and applications.
+  - Make the site work smoothly on computers, tablets, and smartphones.
+  - Connect the system to email notifications and admin approval tools.
 - **Phase 3**: Testing and Deployment (2 weeks) - ฿200,000
-  - Ensure security to prevent malicious spam.
-  - Ensure everything works smoothly. Once approved, launch the site and provide guidance.
+  - Test every feature to ensure it works correctly.
+  - Apply strong security measures to prevent spam and malicious activity.
+  - Launch the site and provide a training guide.
 - **Total Estimated Cost**: ฿1,000,000
 - **Total Estimated Timeline**: 12 weeks.
 
