@@ -34,7 +34,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - Job searching and filtering (Type, Location, Experience Level).
 - Dashboard for companies' HR to manage applications for jobs posted on the site.
 - Email notification for new applications (companies).
-- Company branding and Job post customization (Logo and Job banner).
+- Company branding (Company logo, description, email) and Job post customization (Job banner, description, qualification).
 - Admin approval process for student and staff registration.
 - Admin dashboard for verifying accounts and approving/disapproving job posts.
 - Admin dashboard for account verification and managing job posts.
@@ -117,6 +117,10 @@ To create a user-friendly job board specifically for KU students that connects t
       <td>As a system admin, I want to review and approve new job postings, so that I can ensure the quality and relevance of the jobs displayed on the platform.</td>
       <td>System admin can approve or disapprove a job posting, and the status is updated on the platform.</td>
     </tr>
+    <tr>
+       <td>US11</td>
+       <td> As a Company HR representative, I want to be notified when a new application is submitted, so I am aware of a new candidate </td>
+       <td> Company will get email notification via email linked to the company account when a new application is submitted by a talented </td>
   </tbody>
 </table>
 
