@@ -1,0 +1,26 @@
+<diagram program="umletino" version="15.1"><zoom_level>19</zoom_level><element><id>UMLUseCase</id><coordinates><x>627</x><y>209</y><w>532</w><h>798</h></coordinates><panel_attributes>Approve Account
+
+Approve Job post
+
+Post job post
+
+Edit job posts
+
+Delete job posts
+
+Update application status
+
+Create an account
+
+Explore available job posts
+
+Filter Available job posts
+
+Edit User Profile
+
+View Student Profile
+
+Apply a job from job posts
+
+
+valign=center</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLActor</id><coordinates><x>304</x><y>361</y><w>133</w><h>209</h></coordinates><panel_attributes>KU Staff</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLActor</id><coordinates><x>1216</x><y>494</y><w>323</w><h>209</h></coordinates><panel_attributes>Company HR representative</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLActor</id><coordinates><x>1311</x><y>190</y><w>133</w><h>209</h></coordinates><panel_attributes>Admin</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLActor</id><coordinates><x>247</x><y>665</y><w>247</w><h>209</h></coordinates><panel_attributes>KU Student/Alumnus</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>399</x><y>684</y><w>437</w><h>133</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;210;50</additional_attributes></element><element><id>Relation</id><coordinates><x>399</x><y>684</y><w>380</w><h>247</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;180;110</additional_attributes></element><element><id>Relation</id><coordinates><x>399</x><y>665</y><w>399</w><h>95</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;20;190;30</additional_attributes></element><element><id>Relation</id><coordinates><x>399</x><y>646</y><w>380</w><h>95</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;30;180;10</additional_attributes></element><element><id>Relation</id><coordinates><x>399</x><y>589</y><w>418</w><h>152</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;60;200;10</additional_attributes></element><element><id>Relation</id><coordinates><x>988</x><y>513</y><w>380</w><h>361</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;170;180;10</additional_attributes></element><element><id>Relation</id><coordinates><x>988</x><y>513</y><w>380</w><h>133</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;50;180;10</additional_attributes></element><element><id>Relation</id><coordinates><x>1026</x><y>494</y><w>342</w><h>95</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;30;160;20</additional_attributes></element><element><id>Relation</id><coordinates><x>969</x><y>475</y><w>399</w><h>95</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;190;30</additional_attributes></element><element><id>Relation</id><coordinates><x>950</x><y>418</y><w>418</w><h>152</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;200;60</additional_attributes></element><element><id>Relation</id><coordinates><x>950</x><y>361</y><w>418</w><h>209</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;200;90</additional_attributes></element><element><id>Relation</id><coordinates><x>988</x><y>209</y><w>380</w><h>95</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;30;180;10</additional_attributes></element><element><id>Relation</id><coordinates><x>988</x><y>209</y><w>380</w><h>152</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;60;180;10</additional_attributes></element><element><id>Relation</id><coordinates><x>399</x><y>380</y><w>380</w><h>323</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;180;150</additional_attributes></element><element><id>Relation</id><coordinates><x>399</x><y>380</y><w>399</w><h>380</h></coordinates><panel_attributes></panel_attributes><additional_attributes>10;10;190;180</additional_attributes></element></diagram>

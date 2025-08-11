@@ -1,19 +1,34 @@
-<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><help_text>Space for diagram notes</help_text><element><id>UMLClass</id><coordinates><x>820</x><y>340</y><w>100</w><h>30</h></coordinates><panel_attributes>Company</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>130</x><y>340</y><w>100</w><h>30</h></coordinates><panel_attributes>KU Student</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>580</x><y>340</y><w>100</w><h>30</h></coordinates><panel_attributes>Job</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>470</x><y>210</y><w>100</w><h>30</h></coordinates><panel_attributes>Admin</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>130</x><y>270</y><w>100</w><h>30</h></coordinates><panel_attributes>KU Staff</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>350</x><y>340</y><w>100</w><h>30</h></coordinates><panel_attributes>Job Application</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>440</x><y>340</y><w>160</w><h>50</h></coordinates><panel_attributes>lt=-
+<diagram program="umletino" version="15.1"><zoom_level>17</zoom_level><help_text>Space for diagram notes</help_text><element><id>UMLClass</id><coordinates><x>1462</x><y>663</y><w>170</w><h>51</h></coordinates><panel_attributes>Company</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>289</x><y>663</y><w>187</w><h>68</h></coordinates><panel_attributes>KU 
+Student/Alumnus</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1054</x><y>663</y><w>170</w><h>51</h></coordinates><panel_attributes>Job</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1037</x><y>408</y><w>170</w><h>51</h></coordinates><panel_attributes>Admin</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>289</x><y>544</y><w>170</w><h>51</h></coordinates><panel_attributes>KU Staff</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>663</x><y>663</y><w>170</w><h>51</h></coordinates><panel_attributes>Job Application</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>816</x><y>663</y><w>272</w><h>85</h></coordinates><panel_attributes>lt=-
 m1=0..n
 m2=1
-for &gt;</panel_attributes><additional_attributes>10;20;140;20</additional_attributes></element><element><id>Relation</id><coordinates><x>220</x><y>340</y><w>150</w><h>50</h></coordinates><panel_attributes>lt=-
+for &gt;</panel_attributes><additional_attributes>10;20;140;20</additional_attributes></element><element><id>Relation</id><coordinates><x>459</x><y>663</y><w>238</w><h>85</h></coordinates><panel_attributes>lt=-
 m1=1
 m2=0..n
-submitted &gt;</panel_attributes><additional_attributes>10;20;130;20</additional_attributes></element><element><id>Relation</id><coordinates><x>670</x><y>340</y><w>170</w><h>50</h></coordinates><panel_attributes>lt=-
+submit &gt;</panel_attributes><additional_attributes>10;20;120;20</additional_attributes></element><element><id>Relation</id><coordinates><x>1207</x><y>663</y><w>289</w><h>85</h></coordinates><panel_attributes>lt=-
 m1=0..n
 m2=1
-&lt; post</panel_attributes><additional_attributes>10;20;150;20</additional_attributes></element><element><id>Relation</id><coordinates><x>530</x><y>230</y><w>140</w><h>130</h></coordinates><panel_attributes>lt=-
+&lt; post</panel_attributes><additional_attributes>10;20;150;20</additional_attributes></element><element><id>Relation</id><coordinates><x>1122</x><y>442</y><w>170</w><h>255</h></coordinates><panel_attributes>lt=-
 m1=1
 m2=0..n
-approves &gt;</panel_attributes><additional_attributes>10;10;10;60;100;60;100;110</additional_attributes></element><element><id>Relation</id><coordinates><x>400</x><y>230</y><w>130</w><h>130</h></coordinates><panel_attributes>lt=-
+approves &gt;</panel_attributes><additional_attributes>10;10;10;130</additional_attributes></element><element><id>Relation</id><coordinates><x>442</x><y>544</y><w>323</w><h>153</h></coordinates><panel_attributes>lt=-
 m1=1
 m2=0..n
-&lt; approves</panel_attributes><additional_attributes>100;10;100;60;10;60;10;110</additional_attributes></element><element><id>Relation</id><coordinates><x>220</x><y>270</y><w>190</w><h>90</h></coordinates><panel_attributes>lt=-
+observes &gt;</panel_attributes><additional_attributes>10;20;150;20;150;70</additional_attributes></element><element><id>Relation</id><coordinates><x>272</x><y>408</y><w>204</w><h>170</h></coordinates><panel_attributes>lt=-
+m1=1
+m2=1
+submit &gt;</panel_attributes><additional_attributes>20;80;20;20;100;20</additional_attributes></element><element><id>Relation</id><coordinates><x>119</x><y>289</y><w>357</w><h>459</h></coordinates><panel_attributes>lt=-
+m1=1
+m2=1
+submit &gt;</panel_attributes><additional_attributes>100;240;10;240;10;10;190;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>442</x><y>408</y><w>221</w><h>68</h></coordinates><panel_attributes>KU Staff
+Registration Form</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>646</x><y>408</y><w>425</w><h>85</h></coordinates><panel_attributes>lt=-
 m1=1
 m2=0..n
-Observes &gt;</panel_attributes><additional_attributes>10;20;150;20;150;70</additional_attributes></element></diagram>
+&lt; approves</panel_attributes><additional_attributes>230;20;10;20</additional_attributes></element><element><id>UMLClass</id><coordinates><x>442</x><y>272</y><w>221</w><h>68</h></coordinates><panel_attributes>KU Student/Alumnus
+Registration Form</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>646</x><y>272</y><w>459</w><h>170</h></coordinates><panel_attributes>lt=-
+m1=1
+m2=0..n
+&lt; approves</panel_attributes><additional_attributes>240;80;240;20;10;20</additional_attributes></element><element><id>Relation</id><coordinates><x>731</x><y>697</y><w>867</w><h>187</h></coordinates><panel_attributes>lt=-
+m1=0..n
+m2=1
+&lt; update status</panel_attributes><additional_attributes>10;10;10;90;480;90;480;10</additional_attributes></element></diagram>
