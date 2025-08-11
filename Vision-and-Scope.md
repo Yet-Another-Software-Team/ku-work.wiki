@@ -39,7 +39,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - Admin dashboard for verifying accounts and approving/disapproving job posts.
 - Admin dashboard for account verification and managing job posts.
 - Student/Alumni job application with essential document attachment.
-- Student/Alumni profile (stored essential data including Name, Picture, Occupation, Contacts, Social Account (i.e., LinkedIn, GitHub).
+- Student/Alumni profile (stored essential data including Name, Picture, Occupation, Contacts, Social Account (i.e., LinkedIn, GitHub).)
 - Email notification for students for application status update (reject/approve).
 - University Staff Account (with @ku.th Gmail) with minimal profile details.
 - Google OAuth2 to register Student and University Staff (requires manual data input to fully register).
@@ -130,7 +130,13 @@ To create a user-friendly job board specifically for KU students that connects t
 - **Jobs**: Job postings including details like title, description, and company branding.
 - **Applications**: Submissions by students, including their transcripts and contact information.
 
-## 5. Estimated Timeline and Pricing
+## 5. Design Diagram
+### Domain Design Diagram
+![Domain Design Diagram](./domain-design-diagram.png)
+### Use Case Diagram
+![Use Case Diagram](./usecase-diagram.png)
+
+## 6. Estimated Timeline and Pricing
 - **Phase 1**: Requirements Gathering and Design (2 weeks) - ฿200,000
   - Specifying the requirements.
   - Planning site structures.
@@ -144,6 +150,7 @@ To create a user-friendly job board specifically for KU students that connects t
 - **Total Estimated Cost**: ฿1,000,000
 - **Total Estimated Timeline**: 12 weeks.
 
-## 6.Framework
+
+## 7.Framework
 - Frontend: Vite + Vue3
 - Backend: Golang
