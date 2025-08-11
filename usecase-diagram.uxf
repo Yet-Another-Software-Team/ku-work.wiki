@@ -4,7 +4,7 @@
   <element>
     <id>UMLUseCase</id>
     <coordinates>
-      <x>580</x>
+      <x>820</x>
       <y>160</y>
       <w>640</w>
       <h>860</h>
@@ -40,8 +40,8 @@ valign=center</panel_attributes>
   <element>
     <id>UMLActor</id>
     <coordinates>
-      <x>280</x>
-      <y>260</y>
+      <x>520</x>
+      <y>480</y>
       <w>140</w>
       <h>220</h>
     </coordinates>
@@ -51,7 +51,7 @@ valign=center</panel_attributes>
   <element>
     <id>UMLActor</id>
     <coordinates>
-      <x>1280</x>
+      <x>1520</x>
       <y>540</y>
       <w>380</w>
       <h>220</h>
@@ -62,7 +62,7 @@ valign=center</panel_attributes>
   <element>
     <id>UMLActor</id>
     <coordinates>
-      <x>1400</x>
+      <x>1640</x>
       <y>180</y>
       <w>140</w>
       <h>220</h>
@@ -73,7 +73,7 @@ valign=center</panel_attributes>
   <element>
     <id>UMLActor</id>
     <coordinates>
-      <x>200</x>
+      <x>440</x>
       <y>740</y>
       <w>300</w>
       <h>220</h>
@@ -84,7 +84,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
+      <x>620</x>
       <y>700</y>
       <w>400</w>
       <h>120</h>
@@ -95,7 +95,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
+      <x>620</x>
       <y>740</y>
       <w>440</w>
       <h>80</h>
@@ -106,7 +106,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
+      <x>620</x>
       <y>640</y>
       <w>380</w>
       <h>180</h>
@@ -117,7 +117,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
+      <x>620</x>
       <y>580</y>
       <w>440</w>
       <h>240</h>
@@ -128,7 +128,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
+      <x>620</x>
       <y>520</y>
       <w>400</w>
       <h>300</h>
@@ -139,7 +139,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1020</x>
+      <x>1260</x>
       <y>560</y>
       <w>440</w>
       <h>320</h>
@@ -150,7 +150,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1000</x>
+      <x>1240</x>
       <y>540</y>
       <w>460</w>
       <h>80</h>
@@ -161,7 +161,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1040</x>
+      <x>1280</x>
       <y>500</y>
       <w>420</w>
       <h>120</h>
@@ -172,7 +172,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1000</x>
+      <x>1240</x>
       <y>440</y>
       <w>460</w>
       <h>180</h>
@@ -183,7 +183,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>980</x>
+      <x>1220</x>
       <y>380</y>
       <w>480</w>
       <h>240</h>
@@ -194,7 +194,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>980</x>
+      <x>1220</x>
       <y>320</y>
       <w>480</w>
       <h>300</h>
@@ -205,7 +205,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1000</x>
+      <x>1240</x>
       <y>180</y>
       <w>460</w>
       <h>80</h>
@@ -216,7 +216,7 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>1000</x>
+      <x>1240</x>
       <y>200</y>
       <w>460</w>
       <h>120</h>
@@ -227,34 +227,56 @@ valign=center</panel_attributes>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
-      <y>280</y>
+      <x>620</x>
+      <y>500</y>
       <w>440</w>
-      <h>360</h>
+      <h>140</h>
     </coordinates>
     <panel_attributes/>
-    <additional_attributes>10.0;10.0;200.0;160.0</additional_attributes>
+    <additional_attributes>10.0;10.0;200.0;50.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
-      <y>280</y>
+      <x>620</x>
+      <y>500</y>
       <w>380</w>
-      <h>420</h>
+      <h>200</h>
     </coordinates>
     <panel_attributes/>
-    <additional_attributes>10.0;10.0;170.0;190.0</additional_attributes>
+    <additional_attributes>10.0;10.0;170.0;80.0</additional_attributes>
   </element>
   <element>
     <id>Relation</id>
     <coordinates>
-      <x>380</x>
+      <x>620</x>
       <y>760</y>
       <w>400</w>
       <h>180</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes>10.0;10.0;180.0;70.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>620</x>
+      <y>500</y>
+      <w>400</w>
+      <h>260</h>
+    </coordinates>
+    <panel_attributes/>
+    <additional_attributes>10.0;10.0;180.0;110.0</additional_attributes>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>1240</x>
+      <y>560</y>
+      <w>460</w>
+      <h>260</h>
+    </coordinates>
+    <panel_attributes/>
+    <additional_attributes>10.0;110.0;210.0;10.0</additional_attributes>
   </element>
 </diagram>
