@@ -3,7 +3,7 @@
 ## 1. Problem Statement
 
 ### 1.1 Background
-This project aims to create a job board website that makes it easier for companies to connect with talented students and alumni from Kasetsart University (KU) students and alumni in the field of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE) majors. Currently, the connection between companies and students is weak, limiting students' access to internships and job opportunities. This platform will improve the job-seeking experience for KU students/alumni and give companies opportunities to seek talent from the SKE and CPE programs directly.
+This project aims to create a job board website that makes it easier for companies to connect with talented students and alumni from Kasetsart University (KU) students and alumni in the fields of Software and Knowledge Engineering (SKE) and Computer Engineering (CPE). Currently, the connection between companies and students is weak, limiting students' access to internships and job opportunities. This platform will improve the job-seeking experience for KU students/alumni and give companies opportunities to recruit talent from the SKE and CPE programs directly.
 
 ### 1.2 Stakeholders and Their Needs
 
