@@ -34,11 +34,11 @@ To create a user-friendly job board specifically for KU students that connects t
 - Job searching and filtering (Type, Location, Experience Level).
 - Dashboard for companies' HR to manage applications for jobs posted on the site.
 - Email notification for new applications (companies).
-- Company branding (Company logo, description, email) and Job post customization (Job banner, description, qualification).
+- Company branding (Company logo, Company Banner, description, emails, etc.) and Job post customization (Job description, qualification, type, etc.).
 - Admin approval process for student and staff registration.
 - Admin dashboard for verifying accounts and approving/disapproving job posts.
 - Student/Alumni job application with essential document attachment.
-- Student/Alumni profile (stored essential data including Name, Picture, Occupation, Contacts, Social Account (i.e., LinkedIn, GitHub).)
+- Student/Alumni profile (stored essential data including Name, Picture, Occupation, Contacts, Social Account (i.e., LinkedIn, GitHub)).
 - Email notification for students for application status update (reject/approve).
 - University Staff Account (with @ku.th Gmail) with minimal profile details.
 - Google OAuth2 to register Student and University Staff (requires manual data input to fully register).
