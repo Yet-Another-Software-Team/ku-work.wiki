@@ -6,8 +6,6 @@
 - Document exported functions and packages using GoDoc comments.
 - Avoid using global variables unless absolutely necessary.
 - Handle errors explicitly and consistently, returning errors up the stack.
-- Prefer composition to inheritance; use interfaces where appropriate for abstraction.
-- Use dependency injection for easier testing.
 - `main.go` will only contain server starting logic, for example: setting up database connection, checking environment variable
 
 ## Vue Guidelines
