@@ -53,10 +53,12 @@ To create a user-friendly job board specifically for KU students that connects t
 
 ### 2.4 Assumptions and Risks
 - Assumption: The Admin team will have the capacity to manually review and approve all job posts and user registrations in a timely manner.
-- Risk and Mitigation: 
-    - Risk:Potential for spam and inappropriate job postings.
+- Risk and Mitigation:
+    1. Risk 1
+        - Risk:Potential for spam and inappropriate job postings.
         - Mitigation: Admin must approve all post manually and have mechanics to prevent spamming.
-    - Risk: Potential for impersonation of the company.
+    2. Risk 2
+        - Risk: Potential for impersonation of the company.
         - Mitigation: Admin must approve company account creation.
 
 ## 3. User Stories
