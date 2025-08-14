@@ -1,5 +1,5 @@
 ## Golang Guidelines
-- Follow official Go standard library conventions wherever possible.
+- Code must be formatted with `gofmt` before PR opened.
 - Use meaningful variable and function names, avoiding abbreviations except for common ones (e.g., ctx, err).
 - Organize code in packages logically based on domain and functionality.
 - Write unit tests for all core logic and functions, aiming for high coverage.
