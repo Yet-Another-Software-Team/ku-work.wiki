@@ -27,12 +27,6 @@ This project will produce a job board application.
 - **Accountability:** Each member is responsible for timely updates and task completion.
 - **Transparency:** Progress and blockers are reported honestly in meetings and Discord.
 
-## Roles & Responsibilities
-- **Project Lead:** Facilitates meetings, guides decision-making, and resolves disputes.
-- **Developers:** Implement features, write tests, and update documentation.
-- **QA:** Reviews code and ensures quality standards.
-- **Documentation:** Maintains README and API docs.
-
 ## Tools & Platforms
 - **Discord:** Main channel for communication and progress updates.
 - **GitHub:** Source code management and issue tracking.
@@ -43,12 +37,6 @@ Decisions are made by majority voting during weekly meetings. If consensus canno
 
 ## Absence/Emergency Protocol
 Members should notify the team in advance if they cannot attend a meeting or meet a deadline.
-
-## Onboarding
-New members should review all README files and attend an orientation meeting to get started.
-
-## Conflict Resolution
-Conflicts should be discussed openly and respectfully in meetings. If unresolved, escalate to the instructor or advisor.
 
 ## Review & Retrospective
 A retrospective will be held at the end of each sprint to review progress, discuss challenges, and plan improvements.
