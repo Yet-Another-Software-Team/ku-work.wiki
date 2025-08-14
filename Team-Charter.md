@@ -9,16 +9,17 @@ This project will produce a job board application.
 - All features must be developed on the development branch and merged via Pull Request (PR).
     - Pull requests must be approved by at least 2 people. **The owner of the task cannot approve their own PR.**
 - The following documentation must contain up-to-date data at all PRs:
-    - `README.md`: The project will contain 3 `README.md` files, all of which must include prerequisites, installation guide, and how to run.
+    - `README.md`: The project will contain 3 `README.md` files, all of which must include prerequisites, installation guide, and instructions on how to run.
         1. Project root: overall application information
         2. `backend` directory: backend (Go) information
         3. `frontend` directory: frontend (Nuxt) information
-    - API documentation: Contains data about API specification including date, request path, request type, request body, description, and notes. (Stored in project wiki, notes must contain link to specific PR that the API is implemented if the branch doesn't merged to main yet.)
+    - API documentation: Contains data about API specification including date, request path, request type, request body, description, and notes. (Stored in the project wiki; notes must contain a link to the specific PR where the API is implemented if the branch hasn't been merged to main yet.)
+- Under no circumstances should a member push directly to the main branch.
 
 ## Workflow
 - Every member will meet and discuss every **Wednesday** for Sprint Retrospective and Sprint Planning.
 - Communication and updates are done via Discord and Jira.
-    - If member is mentioned in Discord Chat (via `@member_name`), the specified member must reply to the message or communicate with person who mention them in 24 hours.
+    - If a member is mentioned in Discord chat (via `@member_name`), the specified member must reply to the message or communicate with the person who mentioned them within 24 hours.
 - Tasks are tracked via Jira.
 - Defects and issues are recorded using GitHub's Issue Tracker.
 
@@ -33,7 +34,7 @@ This project will produce a job board application.
 - **Jira:** Task tracking and project planning.
 
 ## Decision Making
-Decisions are made by majority voting during weekly meetings. If majority of vote cannot be reached, the Project Lead makes the final call.
+Decisions are made by majority voting during weekly meetings. If a majority vote cannot be reached, the Project Lead makes the final call.
 
 ## Absence/Emergency Protocol
 Members should notify the team in advance if they cannot attend a meeting or meet a deadline.
