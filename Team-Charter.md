@@ -33,7 +33,7 @@ This project will produce a job board application.
 - **Jira:** Task tracking and project planning.
 
 ## Decision Making
-Decisions are made by majority voting during weekly meetings. If consensus cannot be reached, the Project Lead makes the final call.
+Decisions are made by majority voting during weekly meetings. If majority of vote cannot be reached, the Project Lead makes the final call.
 
 ## Absence/Emergency Protocol
 Members should notify the team in advance if they cannot attend a meeting or meet a deadline.
