@@ -7,7 +7,7 @@ This project will produce a job board application.
     - If the work can be observed online and tracked via Jira, members can skip reporting progress via Discord unless specifically requested.
     - If members are requested to report progress (e.g., if "no progress can be observed" online), they must be able to prove that progress is being made on the project.
 - All features must be developed on the development branch and merged via Pull Request (PR).
-    - Pull requests must be approved by at least 2 people. **The owner of the task cannot approve their own PR.**
+    - Pull requests must be approved by at least 1 person. **The owner of the task cannot approve their own PR.**
 - The following documentation must contain up-to-date data at all PRs:
     - `README.md`: The project will contain 3 `README.md` files, all of which must include prerequisites, installation guide, and instructions on how to run.
         1. Project root: overall application information
