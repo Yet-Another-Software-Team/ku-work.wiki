@@ -1,6 +1,3 @@
-## Statement of Work
-This project will produce a job board application.
-
 ## Development Process
 - Development will follow an iterative process.
 - Members are required to update their progress in the Discord group.
