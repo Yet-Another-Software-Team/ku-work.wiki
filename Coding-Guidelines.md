@@ -10,7 +10,7 @@
 
 ## Vue Guidelines
 - Structure components following single-file component (SFC) conventions: `<template>`, `<script>`, `<style>` sections.
-- Use Pascal Case for component names and kebab-case for file names.
+- Use Pascal Case for component names and snake_case for file names.
 - Keep components small and focused; split complex logic into sub-components.
 - Write unit tests for components using tools like Jest or Vue Test Utils.
 - Use ESLint and Prettier for code formatting and linting.
