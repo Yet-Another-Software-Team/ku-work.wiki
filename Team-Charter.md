@@ -28,7 +28,7 @@
 
 
 ## Workflow
-- Every member will meet and discuss every **Wednesday** for Sprint Retrospective and Sprint Planning.
+- Every member will meet and discuss every **Wednesday** after Colloborative Software Process class at Department of Computer Engineering Building for Sprint Retrospective and Sprint Planning.
 - Communication and updates are done via Discord and Jira.
     - If a member is mentioned in Discord chat (via `@member_name`), the specified member must reply to the message or communicate with the person who mentioned them within 24 hours.
 - Tasks are tracked via Jira.
