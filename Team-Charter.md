@@ -51,4 +51,4 @@ Decisions are made by majority voting during weekly meetings. If a majority vote
 Members should notify the team in advance if they cannot attend a meeting or meet a deadline.
 
 ## Review & Retrospective
-A retrospective will be held at the end of each sprint to review progress, discuss challenges, and plan improvements.
+A retrospective will be held informally at the end of each sprint to review progress, discuss challenges, and plan improvements.
