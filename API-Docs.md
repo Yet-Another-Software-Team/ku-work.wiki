@@ -103,4 +103,3 @@ Collection of Implemented API for easier team collaboration
     <td>Not yet implemented</td>
   </tr>
 </tbody></table>
-***
