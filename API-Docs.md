@@ -92,4 +92,14 @@ Collection of Implemented API for easier team collaboration
     <td>Required: credentials cookies</td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/3"> PR-3 </a></td>
   </tr>
+  <tr>
+    <td>23/08/2025</td>
+    <td>Mock</td>
+    <td>/student/<uuid></td>
+    <td>GET</td>
+    <td></td>
+    <td>Mock Student Data</td>
+    <td>Required: Authorization Headers</td>
+    <td>Not yet implemented</td>
+  </tr>
 </tbody></table>
