@@ -89,7 +89,7 @@ Collection of Implemented API for easier team collaboration
     <td>POST</td>
     <td>{<br>&emsp;name: string[0..128],<br>&emsp;position: string[0..128], <br>&emsp;duration: string[0..128], <br>&emsp;description: string[0..16384], <br>&emsp;location: string[0..128], <br>&emsp;jobtype: string('fulltime', 'parttime', 'contract', 'casual', 'internship'), <br>&emsp;experience: string('newgrad','junior','senior','manager','internship'), <br>&emsp;minsalary: uint, <br>&emsp;maxsalary: uint<br>}</td>
     <td></td>
-    <td>Required: credentials cookies</td>
+    <td>Required: Authorization Headers</td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/3"> PR-3 </a></td>
   </tr>
   <tr>
@@ -101,5 +101,15 @@ Collection of Implemented API for easier team collaboration
     <td>Mock Student Data</td>
     <td>Required: Authorization Headers</td>
     <td>Not yet implemented</td>
+  </tr>
+  <tr>
+    <td>23/08/2025</td>
+    <td>Job</td>
+    <td>/fetch_jobs</td>
+    <td>POST</td>
+    <td>{<br>&emsp;limit: uint[0..=128],<br>&emsp;offset: uint[0..=128],<br>&emsp;location: string[0..128],<br>&emsp;keyword: string[0..256],<br>&emsp;jobtype: [0..5]string[0..32],<br>&emsp;experience: [0..5]string[0..32],<br>&emsp;minsalary: uint,<br>&emsp;maxsalary: uint<br>}</td>
+    <td>Returns a list of jobs from the specified query<br><br>Example:<br>{<br>&emsp;"jobs": [<br>&emsp;&emsp;{<br>&emsp;&emsp;&emsp;"id": 1,<br>&emsp;&emsp;&emsp;"createdAt": "2025-08-23T18:17:51.746604+07:00",<br>&emsp;&emsp;&emsp;"name": "IT",<br>&emsp;&emsp;&emsp;"companyId": "2d7f403e-8831-4805-a15b-65d48f6db46e",<br>&emsp;&emsp;&emsp;"position": "it",<br>&emsp;&emsp;&emsp;"duration": "forever",<br>&emsp;&emsp;&emsp;"description": "it position",<br>&emsp;&emsp;&emsp;"location": "thailand",<br>&emsp;&emsp;&emsp;"jobType": "casual",<br>&emsp;&emsp;&emsp;"experienceType": "newgrad",<br>&emsp;&emsp;&emsp;"minSalary": 1,<br>&emsp;&emsp;&emsp;"maxSalary": 1,<br>&emsp;&emsp;&emsp;"approved": false<br>&emsp;&emsp;}<br>&emsp;]<br>}<br></td>
+    <td></td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/8"> PR-8 </a></td>
   </tr>
 </tbody></table>
