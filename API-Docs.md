@@ -99,7 +99,7 @@ Collection of Implemented API for easier team collaboration
     <td>GET</td>
     <td></td>
     <td>Mock Student Data</td>
-    <td>Required: Authorization Headers</td>
+    <td></td>
     <td>Not yet implemented</td>
   </tr>
   <tr>
