@@ -95,7 +95,7 @@ Collection of Implemented API for easier team collaboration
   <tr>
     <td>23/08/2025</td>
     <td>Mock</td>
-    <td>/student/<uuid></td>
+    <td>/student/&lt;uuid&gt;</td>
     <td>GET</td>
     <td></td>
     <td>Mock Student Data</td>
@@ -103,3 +103,4 @@ Collection of Implemented API for easier team collaboration
     <td>Not yet implemented</td>
   </tr>
 </tbody></table>
+***
