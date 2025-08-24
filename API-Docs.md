@@ -112,4 +112,14 @@ Collection of Implemented API for easier team collaboration
     <td></td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/8"> PR-8 </a></td>
   </tr>
+  <tr>
+    <td>24/08/2025</td>
+    <td>Student</td>
+    <td>/students/register</td>
+    <td>POST</td>
+    <td>As form/multi-part<br><br>{<br>&emsp;phone: ?string[0..20],<br>&emsp;birthDate: ?string[0..27], // In RFC3339 format<br>&emsp;aboutMe: ?string[0..16384],<br>&emsp;github: ?string[0..256],<br>&emsp;linkedIn: ?string[0..256],<br>&emsp;studentId: string[10],<br>&emsp;major: string('Software and Knowledge Engineering', 'Computer Engineering'),<br>&emsp;studentStatus: string('Graduated', 'Current Student'),<br>&emsp;photo: File,<br>&emsp;statusPhoto File<br>}</td>
+    <td>Creates a student instance.<br><br>On success:<br>{"message": "ok"}<br><br>On failure:<br>{"error": "[Error message]"}</td>
+    <td>Required: Authorization Headers</td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/9"> PR-9 </a></td>
+  </tr>
 </tbody></table>
