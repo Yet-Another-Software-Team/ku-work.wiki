@@ -122,4 +122,24 @@ Collection of Implemented API for easier team collaboration
     <td>Required: Authorization Headers</td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/9"> PR-9 </a></td>
   </tr>
+  <tr>
+    <td>24/08/2025</td>
+    <td>Student</td>
+    <td>/students/profile</td>
+    <td>GET</td>
+    <td>?id=[UserID]</td>
+    <td>Gets student profile data.<br><br>On success:<br>{<br>&emsp;"profile": {<br>&emsp;&emsp;"id": "[UserID]",<br>&emsp;&emsp;"approved": false,<br>&emsp;&emsp;"created": "[Created Date]",<br>&emsp;&emsp;"phone": "[phone number]",<br>&emsp;&emsp;"photo": "/files/student_photo/[UserID]",<br>&emsp;&emsp;"birthDate": "[Birth Date]",<br>&emsp;&emsp;"aboutMe": ";)",<br>&emsp;&emsp;"github": "https://github.com/",<br>&emsp;&emsp;"linkedIn": "https://linkedin.com/",<br>&emsp;&emsp;"studentId": "6610293848",<br>&emsp;&emsp;"major": "Software and Knowledge Engineering",<br>&emsp;&emsp;"status": "Graduated",<br>&emsp;&emsp;"statusFile": "/files/status_photo/[UserID]"<br>&emsp;}<br>}<br><br><br>On failure:<br>{"error": "[Error message]"}</td>
+    <td>Required: Authorization Headers</td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/10"> PR-10 </a></td>
+  </tr>
+  <tr>
+    <td>24/08/2025</td>
+    <td>Student</td>
+    <td>/students/edit</td>
+    <td>PATCH</td>
+    <td>As form/multi-part<br><br>{<br>&emsp;phone: ?string[0..20],<br>&emsp;birthDate: ?string[0..27], // In RFC3339 format<br>&emsp;aboutMe: ?string[0..16384],<br>&emsp;github: ?string[0..256],<br>&emsp;linkedIn: ?string[0..256],<br>&emsp;studentStatus: string('Graduated', 'Current Student'),<br>&emsp;photo: File}</td>
+    <td>Gets student profile data.<br><br>On success:<br>{<br>&emsp;"profile": {<br>&emsp;&emsp;"id": "[UserID]",<br>&emsp;&emsp;"approved": false,<br>&emsp;&emsp;"created": "[Created Date]",<br>&emsp;&emsp;"phone": "[phone number]",<br>&emsp;&emsp;"photo": "/files/student_photo/[UserID]",<br>&emsp;&emsp;"birthDate": "[Birth Date]",<br>&emsp;&emsp;"aboutMe": ";)",<br>&emsp;&emsp;"github": "https://github.com/",<br>&emsp;&emsp;"linkedIn": "https://linkedin.com/",<br>&emsp;&emsp;"studentId": "6610293848",<br>&emsp;&emsp;"major": "Software and Knowledge Engineering",<br>&emsp;&emsp;"status": "Graduated",<br>&emsp;&emsp;"statusFile": "/files/status_photo/[UserID]"<br>&emsp;}<br>}<br><br><br>On failure:<br>{"error": "[Error message]"}</td>
+    <td>Required: Authorization Headers</td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/10"> PR-10 </a></td>
+  </tr>
 </tbody></table>
