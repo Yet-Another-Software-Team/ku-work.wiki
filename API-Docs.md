@@ -18,7 +18,7 @@ Collection of Implemented API for easier team collaboration
     <td>/register</td>
     <td>POST</td>
     <td>{ username: string, password: string }</td>
-    <td>Register User via Username and Passowrd</td>
+    <td>Register User via Username and Password</td>
     <td></td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/4"> PR-4 </a></td>
   </tr>
@@ -28,7 +28,7 @@ Collection of Implemented API for easier team collaboration
     <td>/login</td>
     <td>POST</td>
     <td>{ username: string, password: string }</td>
-    <td>Login User via Username and Passowrd</td>
+    <td>Login User via Username and Password</td>
     <td></td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/4"> PR-4 </a></td>
   </tr>
