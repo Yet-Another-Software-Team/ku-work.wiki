@@ -159,6 +159,6 @@ To create a user-friendly job board specifically for KU students that connects t
 
 
 ## 7.Framework
-- Frontend: Vite + Vue3
+- Frontend: Vite + Nuxt
 - Backend: Gin + Golang
 - Database System: PostgreSQL
