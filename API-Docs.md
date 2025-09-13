@@ -125,16 +125,6 @@ Collection of Implemented API for easier team collaboration
   </tr>
   <tr>
     <td>23/08/2025</td>
-    <td>Mock</td>
-    <td>/student</td>
-    <td>GET</td>
-    <td></td>
-    <td>Mock Student Data</td>
-    <td></td>
-    <td>Not yet implemented</td>
-  </tr>
-  <tr>
-    <td>23/08/2025</td>
     <td>Job</td>
     <td>/job</td>
     <td>GET</td>
