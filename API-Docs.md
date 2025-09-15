@@ -134,6 +134,16 @@ Collection of Implemented API for easier team collaboration
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/8"> PR-8 </a></td>
   </tr>
   <tr>
+    <td>23/08/2025</td>
+    <td>Job</td>
+    <td>/job</td>
+    <td>PATCH</td>
+    <td>{<br>&emsp;"name": ?string[0..128],<br>&emsp;"id": uint,<br>&emsp;"position": ?string[0..128],<br>&emsp;"duration": ?string[0..128],<br>&emsp;"description": ?string[0..16384],<br>&emsp;"location": ?string[0..128],<br>&emsp;"jobtype": ?string('fulltime', 'parttime', 'contract', 'casual', 'internship'),<br>&emsp;"experience": ?string('newgrad', 'junior', 'senior', 'manager', 'internship'),<br>&emsp;"minsalary": uint,<br>&emsp;"maxsalary": uint,<br>&emsp;"open": boolean<br>}<br></td>
+    <td>Create edit a job<br><br>On success:<br>{"message": "job updated successfully"}</td>
+    <td>Required: Authorization Headers</td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/19"> PR-19 </a></td>
+  </tr>
+  <tr>
     <td>24/08/2025</td>
     <td>Student</td>
     <td>/students/register</td>
@@ -146,7 +156,7 @@ Collection of Implemented API for easier team collaboration
   <tr>
     <td>24/08/2025</td>
     <td>Student</td>
-    <td>/students/profile</td>
+    <td>/students</td>
     <td>GET</td>
     <td>?id=[UserID]</td>
     <td>Gets student profile data.<br><br>On success:<br>{<br>&emsp;"profile": {<br>&emsp;&emsp;"id": "[UserID]",<br>&emsp;&emsp;"approved": false,<br>&emsp;&emsp;"created": "[Created Date]",<br>&emsp;&emsp;"phone": "[phone number]",<br>&emsp;&emsp;"photo": "/files/student_photo/[UserID]",<br>&emsp;&emsp;"birthDate": "[Birth Date]",<br>&emsp;&emsp;"aboutMe": ";)",<br>&emsp;&emsp;"github": "https://github.com/",<br>&emsp;&emsp;"linkedIn": "https://linkedin.com/",<br>&emsp;&emsp;"studentId": "6610293848",<br>&emsp;&emsp;"major": "Software and Knowledge Engineering",<br>&emsp;&emsp;"status": "Graduated",<br>&emsp;&emsp;"statusFile": "/files/status_photo/[UserID]"<br>&emsp;}<br>}<br><br><br>On failure:<br>{"error": "[Error message]"}</td>
@@ -156,12 +166,22 @@ Collection of Implemented API for easier team collaboration
   <tr>
     <td>24/08/2025</td>
     <td>Student</td>
-    <td>/students/edit</td>
+    <td>/students</td>
     <td>PATCH</td>
     <td>As form/multi-part<br><br>{<br>&emsp;phone: ?string[0..20],<br>&emsp;birthDate: ?string[0..27], // In RFC3339 format<br>&emsp;aboutMe: ?string[0..16384],<br>&emsp;github: ?string[0..256],<br>&emsp;linkedIn: ?string[0..256],<br>&emsp;studentStatus: string('Graduated', 'Current Student'),<br>&emsp;photo: File}</td>
     <td>Gets student profile data.<br><br>On success:<br>{<br>&emsp;"profile": {<br>&emsp;&emsp;"id": "[UserID]",<br>&emsp;&emsp;"approved": false,<br>&emsp;&emsp;"created": "[Created Date]",<br>&emsp;&emsp;"phone": "[phone number]",<br>&emsp;&emsp;"photo": "/files/student_photo/[UserID]",<br>&emsp;&emsp;"birthDate": "[Birth Date]",<br>&emsp;&emsp;"aboutMe": ";)",<br>&emsp;&emsp;"github": "https://github.com/",<br>&emsp;&emsp;"linkedIn": "https://linkedin.com/",<br>&emsp;&emsp;"studentId": "6610293848",<br>&emsp;&emsp;"major": "Software and Knowledge Engineering",<br>&emsp;&emsp;"status": "Graduated",<br>&emsp;&emsp;"statusFile": "/files/status_photo/[UserID]"<br>&emsp;}<br>}<br><br><br>On failure:<br>{"error": "[Error message]"}</td>
     <td>Required: Authorization Headers</td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/10"> PR-10 </a></td>
+  </tr>
+  <tr>
+    <td>24/08/2025</td>
+    <td>Student</td>
+    <td>/students/approve</td>
+    <td>POST</td>
+    <td>{<br>&emsp;id: string[0..128]<br>}</td>
+    <td>Gets student profile data.<br><br>On success:<br>{"message": "ok"}<br><br><br>On failure:<br>{"error": "[Error message]"}</td>
+    <td>Required: Authorization Headers (Admin only)</td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/11"> PR-11 </a></td>
   </tr>
   <tr>
     <td>09/09/2025</td>
@@ -172,5 +192,25 @@ Collection of Implemented API for easier team collaboration
     <td>Serves uploaded files by file ID<br><br>Returns the file with appropriate Content-Type header</td>
     <td>Supports images (JPG, JPEG, PNG, WEBP) and documents (PDF, DOC, DOCX). Includes path traversal protection.</td>
     <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/23"> PR-23 </a></td>
+  </tr>
+  <tr>
+    <td>15/09/2025</td>
+    <td>Company</td>
+    <td>/company</td>
+    <td>PATCH</td>
+    <td>As form/multi-part:<br>{<br>&emsp;phone: ?string[0..20],<br>&emsp;address: ?string[0..512], <br>&emsp;city: ?string[0..128], <br>&emsp;country: ?string[0..128], <br>&emsp;photo: File, <br>&emsp;banner: File<br>}</td>
+    <td>Edit Company Profile</td>
+    <td>Required: Authorization Headers</td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/26"> PR-26 </a></td>
+  </tr>
+  <tr>
+    <td>15/09/2025</td>
+    <td>Company</td>
+    <td>/company</td>
+    <td>GET</td>
+    <td>{<br>&emsp;id: string[0..64]<br>}</td>
+    <td>Get Company Profile</td>
+    <td></td>
+    <td><a href="https://github.com/Yet-Another-Software-Team/ku-work/pull/26"> PR-26 </a></td>
   </tr>
 </tbody></table>
