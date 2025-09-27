@@ -1,357 +1,930 @@
 # **API Documentation**
 
-Collection of Implemented API for easier team collaboration
+Collection of Implemented APIs and their usage.
 
 ## Auth
 
-### `POST /register`
+### **POST** `/admin/login`
 
-- **Date:** 21/08/2025  
-- **Description:** Register User via Username and Password.  
-- **Request Body:**
-```  
-  {  
-    "username": "string",  
-    "password": "string"  
-  }
-```
+Used to login an admin user via username and password. 
 
-- **Notes:** None  
-- **PR:** [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
-
-### `POST /login`
-
-- **Date:** 21/08/2025  
-- **Description:** Login User via Username and Password.  
-- **Request Body:**
-```  
-  {  
-    "username": "string",  
-    "password": "string"  
-  }
-```
-- **Notes:** None  
-- **PR:** [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
-
-### `POST /google/login`
-
-- **Date:** 21/08/2025  
-- **Description:** Login User via Google OAuth Authentication Code.  
-- **Request Body:**  
-```
-  {  
-    "code": "string"  
-  }
-```
-
-- **Notes:** None  
-- **PR:** [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
-
-### `POST /refresh`
-
-- **Date:** 21/08/2025  
-- **Description:** Refresh User Token.  
-- **Request Body:** None  
-- **Notes:** Required: credentials cookies  
-- **PR:** [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
-
-### `POST /logout`
-
-- **Date:** 21/08/2025  
-- **Description:** Logout User and remove saved refresh token.  
-- **Request Body:** None  
-- **Notes:** Required: credentials cookies  
-- **PR:** [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
-
-### `POST /company/register`
-
-- **Date:** 09/09/2025  
-- **Description:** Register Company Account with Profile Information.  
-- **Request Body:** As form/multi-part  
-```  
-  {  
-    "username": "string[0..256]",  
-    "password": "string[min=8]",  
-    "email": "string[0..100]",  
-    "phone": "string[0..20]",  
-    "address": "string[0..200]",  
-    "city": "string[0..100]",  
-    "country": "string[0..100]",  
-    "photo": "File",  
-    "banner": "File"  
-  }
-```
-- **Notes:** Photo and Banner must be image files (JPG, JPEG, PNG, WEBP). Max size: 5MB, Max dimensions: 4096x4096  
-- **PR:** [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
-
-### `POST /company/login`
-
-- **Date:** 09/09/2025  
-- **Description:** Login Company User via Username and Password.  
-- **Request Body:**
-```  
-  {  
-    "username": "string",  
-    "password": "string"  
-  }
-```
-
-- **Notes:** None  
-- **PR:** [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
-
-### `POST /admin/login`
-
-- **Date:** 09/09/2025  
-- **Description:** Login Admin User via Username and Password.  
-- **Request Body:**  
-```  
+**Request**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
 {  
-    "username": "string",  
-    "password": "string"  
+  "username": string,
+  "password": string
 }
 ```
-
-- **Notes:** Only users with admin privileges can use this endpoint.  
-- **PR:** [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
-
-## **Mock**
-
-### `GET /protected`
-
-- **Date:** 21/08/2025  
-- **Description:** Mock Protected Route.  
-- **Request Body:** None  
-- **Notes:** Required: Authorization Headers  
-- **PR:** [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
-
-### `GET /admin`
-
-- **Date:** 22/08/2025  
-- **Description:** Mock Admin Protected Route.  
-- **Request Body:** None  
-- **Notes:** Required: Authorization Headers  
-- **PR:** [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
-
-## **Job**
-
-### `POST /job`
-
-- **Date:** 21/08/2025  
-- **Description:** Create New Job Posting.  
-- **Request Body:**  
-```  
-  {  
-    "name": "string[0..128]",  
-    "position": "string[0..128]",  
-    "duration": "string[0..128]",  
-    "description": "string[0..16384]",  
-    "location": "string[0..128]",  
-    "jobtype": "string('fulltime', 'parttime', 'contract', 'casual', 'internship')",  
-    "experience": "string('newgrad','junior','senior','manager','internship')",  
-    "minsalary": "uint",  
-    "maxsalary": "unit"  
-  }
+**Data example**
+```json
+{
+  "username": "admin",
+  "password": "1234"
+}
 ```
-
-- **Notes:** Required: Authorization Headers (Admin only)  
-- **PR:** [PR-3](https://github.com/Yet-Another-Software-Team/ku-work/pull/3)
-
-### `GET /job`
-
-- **Date:** 23/08/2025  
-- **Description:** Returns a list of jobs from the specified query.  
-- **Query Parameters:**
-    - limit: uint[0..=128],  
-    - offset: uint[0..=128]  
-    - location: string[0..128]  
-    - keyword: string[0..256]  
-    - jobtype: [0..5]string[0..32]  
-    - experience: [0..5]string[0..32]  
-    - minsalary: uint
-    - maxsalary: uint
-
-- **Example Response:**
-```  
-  {  
-    "jobs": [  
-      {  
-        "id": 1,  
-        "createdAt": "2025-08-23T18:17:51.746604+07:00",  
-        "name": "IT",  
-        "companyId": "2d7f403e-8831-4805-a15b-65d48f6db46e",  
-        "position": "it",  
-        "duration": "forever",  
-        "description": "it position",  
-        "location": "thailand",  
-        "jobType": "casual",  
-        "experienceType": "newgrad",  
-        "minSalary": 1,  
-        "maxSalary": 1,  
-        "approved": false  
-      }  
-    ]  
-  }
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "token": string,
+  "username": string,
+  "isStudent": boolean,
+  "isCompany": boolean
+}
 ```
-
-* **Notes:** None  
-* **PR:** [PR-8](https://github.com/Yet-Another-Software-Team/ku-work/pull/8)
-
-### `PATCH /job`
-
-- **Date:** 23/08/2025  
-- **Description:** Edit a job.  
-- **Request Body:**  
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
 ```
-  {  
-    "id": "uint",  
-    "name": "?string[0..128]",  
-    "position": "?string[0..128]",  
-    "duration": "?string[0..128]",  
-    "description": "?string[0..16384]",  
-    "location": "?string[0..128]",  
-    "jobtype": "?string('fulltime', 'parttime', 'contract', 'casual', 'internship')",  
-    "experience": "?string('newgrad', 'junior', 'senior', 'manager', 'internship')",  
-    "minsalary": "?uint",  
-    "maxsalary": "?uint",  
-    "open": "?boolean"  
-  }
+**Notes:**
+ - On success, the refresh token will be put in cookie `refresh_token`.
+ - On success, `isStudent` will always be `false`.
+ - On success, `isCompany` will always be `true`.
+
+**History:**
+ - [09/09/2025] - Added in [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
+
+
+### **POST** `/company/register`
+
+Used to register a company account with specified profile information.
+
+**Request**  
+**Content Type:** `form/multi-part`  
+**Data constraints:**
+```ts  
+{  
+  "username": string[0..256],
+  "password": string[8..],
+  "email":    string[0..100],
+  "phone":    string[0..20],
+  "address":  string[0..200],
+  "city":     string[0..100],
+  "country":  string[0..100],
+  "photo":    File,
+  "banner":   File
+}
 ```
-
-* **Success Response:** {"message": "job updated successfully"}  
-* **Notes:** Required: Authorization Headers  
-* **PR:** [PR-19](https://github.com/Yet-Another-Software-Team/ku-work/pull/19)
-
-## **Student**
-
-### `POST /students/register`
-
-- **Date:** 24/08/2025  
-- **Description:** Creates a student instance.  
-- **Request Body:** As form/multi-part  
+**Data example**
+```js
+const formData = new FormData();
+formData.append("username", "Hartmann LLC");
+formData.append("password", "rS1|Ke#R");
+formData.append("email", "gtruggian4@nymag.com");
+formData.append("phone", "9499336375");
+formData.append("address", "3910 Scofield Pass");
+formData.append("city", "Bangkok");
+formData.append("country", "Thailand");
+formData.append("photo", photoFileInput.value);
+formData.append("banner", bannerFileInput.value);
 ```
-  {  
-    "phone": "?string[0..20]",  
-    "birthDate": "?string[0..27]", // In RFC3339 format  
-    "aboutMe": "?string[0..16384]",  
-    "github": "?string[0..256]",  
-    "linkedIn": "?string[0..256]",  
-    "studentId": "string[10]",  
-    "major": "string('Software and Knowledge Engineering', 'Computer Engineering')",  
-    "studentStatus": "string('Graduated', 'Current Student')",  
-    "photo": "File",  
-    "statusPhoto": "File"  
-  }
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "token": string,
+  "username": string,
+  "isStudent": boolean,
+  "isCompany": boolean
+}
 ```
-
-- **Success Response:** {"message": "ok"}  
-- **Failure Response:** {"error": "[Error message]"}  
-- **Notes:** Required: Authorization Headers  
-- **PR:** [PR-9](https://github.com/Yet-Another-Software-Team/ku-work/pull/9)
-
-### `GET /students`
-
-- **Date:** 24/08/2025  
-- **Description:** Gets student profile data.  
-- **Query Parameters:** 
-  - id: [UserID]  
-- **Success Response:**
-```  
-  {  
-    "profile": {  
-      "id": "[UserID]",  
-      "approved": false,  
-      "created": "[Created Date]",  
-      "phone": "[phone number]",  
-      "photo": "[imageID]",  
-      "birthDate": "[Birth Date]",  
-      "aboutMe": ";)",  
-      "github": "https://github.com/",  
-      "linkedIn": "https://linkedin.com/"  
-      "studentId": "6610293848",  
-      "major": "Software and Knowledge Engineering",  
-      "status": "Graduated",  
-      "statusFile": "[imageID]"  
-    }  
-  }
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
 ```
+**Notes:**
+ - Photo and Banner must be image files (JPG, JPEG, PNG, WEBP). Max size: 5MB, Max dimensions: 4096x4096  
+ - On success, the refresh token will be put in cookie `refresh_token`.
+ - On success, `isStudent` will always be `false`.
+ - On success, `isCompany` will always be `true`.
 
-- **Failure Response:** `{"error": "[Error message]"}`
-- **Notes:** Required: Authorization Headers  
-- **PR:** [PR-10](https://github.com/Yet-Another-Software-Team/ku-work/pull/10)
+**History:**
+ - [09/09/2025] - Added in [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
 
-### `PATCH /students`
+### **POST** `/company/login`
 
-- **Date:** 24/08/2025  
-- **Description:** Edits student profile data.  
-- **Request Body:** As form/multi-part  
+Used to login a company user via username and password. 
+
+**Request**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "username": string,
+  "password": string
+}
 ```
-  {  
-      "phone": "?string[0..20]",  
-      "birthDate": "?string[0..27]", // In RFC3339 format  
-      "aboutMe": "?string[0..16384]",  
-      "github": "?string[0..256]",  
-      "linkedIn": "?string[0..256]",  
-      "studentStatus": "?string('Graduated', 'Current Student')",  
-      "photo": "File"  
-  }
+**Data example**
+```json
+{
+  "username": "Hartmann LLC",
+  "password": "1234"
+}
 ```
-- **Success Response:** (Returns the updated profile object, same as GET)  
-- **Failure Response:** {"error": "[Error message]"}  
-- **Notes:** Required: Authorization Headers  
-- **PR:** [PR-10](https://github.com/Yet-Another-Software-Team/ku-work/pull/10)
-
-### `POST /students/approve`
-
-- **Date:** 24/08/2025  
-- **Description:** Approves a student's profile.  
-- **Request Body:**  
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "token": string,
+  "username": string,
+  "isStudent": boolean,
+  "isCompany": boolean
+}
 ```
-  {  
-    "id": "string[0..128]"  
-  }
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
 ```
+**Notes:**
+ - On success, the refresh token will be put in cookie `refresh_token`.
+ - On success, `isStudent` will always be `false`.
+ - On success, `isCompany` will always be `true`.
 
-- **Success Response:** {"message": "ok"}  
-- **Failure Response:** {"error": "[Error message]"}  
-- **Notes:** Required: Authorization Headers (Admin only)  
-- **PR:** [PR-11](https://github.com/Yet-Another-Software-Team/ku-work/pull/11)
+**History:**
+ - [09/09/2025] - Added in [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
 
-## **File**
+### **POST** `/google/login`
 
-### `GET /files/:fileID`
+Used to login via Google OAuth.
 
-- **Date:** 09/09/2025  
-- **Description:** Serves uploaded files by file ID. Returns the file with the appropriate Content-Type header.  
-- **Request Body:** None  
-- **Notes:** Supports images (JPG, JPEG, PNG, WEBP) and documents (PDF, DOC, DOCX). Includes path traversal protection.  
-- **PR:** [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
-
-## **Company**
-
-### `PATCH /company`
-
-- **Date:** 15/09/2025  
-- **Description:** Edit Company Profile.  
-- **Request Body:** As form/multi-part
-```  
-  {  
-    "phone": "?string[0..20]",  
-    "address": "?string[0..512]",  
-    "city": "?string[0..128]",  
-    "country": "?string[0..128]",  
-    "photo": "File",  
-    "banner": "File"  
-  }
+**Request**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "code": string
+}
 ```
+**Data example**
+```json
+{
+  "code": "XBzatkH+DeKAw6vatp9ZJfw5XrWCbb1CDu2UKY2E7Ow="
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "token":        string,
+  "username":     string,
+  "isCompany":    boolean,
+  "isStudent":    boolean,
+  "isRegistered": boolean
+}
+```
+**Notes:**
+ - On success, the refresh token will be put in cookie `refresh_token`.
+ - On success, `isCompany` will always be `false`.
 
-- **Notes:** Required: Authorization Headers  
-- **PR:** [PR-26](https://github.com/Yet-Another-Software-Team/ku-work/pull/26)
+**History:**
+ - [21/08/2025] - Added in [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
 
-### `GET /company`
+### **POST** `/refresh`
 
-- **Date:** 15/09/2025  
-- **Description:** Get Company Profile.  
-- **Query Parameters:** 
-  - id: string[0..64]  
-- **Notes:** None  
-- **PR:** [PR-26](https://github.com/Yet-Another-Software-Team/ku-work/pull/26)
+Used to refresh the tokens with a refresh token.
+
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "token":         string,
+  "username":      string,
+  "is_student":    boolean,
+  "is_company":    boolean,
+}
+```
+**Notes:**
+ - A valid refresh token must be present in a cookie called `refresh_token`.
+ - On success, a new refresh token will be put in cookie `refresh_token`.
+
+**History:**
+ - [21/08/2025] - Added in [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
+
+### **POST** `/logout`
+
+Used to logout and invalidate a refresh token.
+
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "message": string,
+}
+```
+**Notes:**
+ - A valid refresh token must be present in a cookie called `refresh_token`.
+ - On success, the refresh token specified in cookie `refresh_token` is invalidated.
+ - On success, the cookie `refresh_token` is removed.
+ - On success, the message will always be `Logged out successfully`
+
+**History:**
+ - [21/08/2025] - Added in [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
+
+## Files
+
+### **GET** `/files/:fileID`
+
+Used to retrieve the content of the file specified by fileID in the path.
+
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**On Success**  
+**Content-Type:** Depends on file content  
+**History:**
+ - [09/09/2025] - Added in [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
+
+## Mock
+
+### **GET** `/protected`
+
+Used test authenticated users only endpoints.
+
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+```ts  
+{  
+  "message": string
+}
+```
+**Notes:**
+ - The `Authorization` header must be present in the following format `Bearer [Token]`.
+ - On success, the message will always be `Protected route`.
+
+**History:**
+ - [21/08/2025] - Added in [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
+
+### **GET** `/admin`
+
+Used test admin-only endpoints.
+
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+```ts  
+{  
+  "message": string
+}
+```
+**Notes:**
+ - The `Authorization` header must be present in the following format `Bearer [Token]`.
+ - The user the token corresponds to must be an admin.
+ - On success, the message will always be `Admin route`.
+
+**History:**
+ - [21/08/2025] - Added in [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
+
+## Student
+
+### **POST** `/students/register`
+
+Used to apply for student account using an existing user account with specified profile information.
+
+**Request**  
+**Content Type:** `form/multi-part`  
+**Data constraints:**
+```ts  
+{  
+  "phone":         ?string[0..20],
+  "birthDate":     ?string[0..27],
+  "aboutMe":       ?string[0..16384],
+  "github":        ?string[0..256],
+  "linkedIn":      ?string[0..256],
+  "studentId":     string[10],
+  "major":         string('Software and Knowledge Engineering', 'Computer Engineering'),
+  "studentStatus": string('Graduated', 'Current Student'),
+  "photo":         File,
+  "statusPhoto":   File
+}
+```
+**Data example**
+```js
+const formData = new FormData();
+formData.append("phone", "9499336375");
+formData.append("birthDate", "2025-09-27T04:39:32Z");
+formData.append("aboutMe", "I love C");
+formData.append("github", "https://github.com/me");
+formData.append("linkedIn", "https://linkedin.com/me");
+formData.append("studentId", "6612345678");
+formData.append("major", "Software and Knowledge Engineering");
+formData.append("studentStatus", "Graduated");
+formData.append("photo", photoFileInput.value);
+formData.append("banner", bannerFileInput.value);
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "message": string,
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - On success, `message` will always be `ok`.
+
+**History:**
+ - [24/08/2025] - Added in [PR-9](https://github.com/Yet-Another-Software-Team/ku-work/pull/9)
+
+### **PATCH** `/students`
+
+Used to edit for student profile information.
+
+**Request**  
+**Content Type:** `form/multi-part`  
+**Data constraints:**
+```ts  
+{  
+  "phone":         ?string[0..20],
+  "birthDate":     ?string[0..27],
+  "aboutMe":       ?string[0..16384],
+  "github":        ?string[0..256],
+  "linkedIn":      ?string[0..256],
+  "studentStatus": string('Graduated', 'Current Student'),
+  "photo":         File
+}
+```
+**Data example**
+```js
+const formData = new FormData();
+formData.append("phone", "9499336375");
+formData.append("birthDate", "2025-09-27T04:39:32Z");
+formData.append("aboutMe", "I love C");
+formData.append("github", "https://github.com/me");
+formData.append("linkedIn", "https://linkedin.com/me");
+formData.append("studentStatus", "Graduated");
+formData.append("photo", photoFileInput.value);
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "message": string,
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - User must be a student.
+ - On success, `message` will always be `ok`.
+
+**History:**
+ - [24/08/2025] - Added in [PR-10](https://github.com/Yet-Another-Software-Team/ku-work/pull/10)
+
+### **GET** `/students`
+
+Used to get profile information for a student.
+
+**Request**  
+**Content Type:** `application/x-www-form-urlencoded`  
+**Data constraints:**
+```ts  
+{  
+  "id": ?string[0..128],
+}
+```
+**Data example**
+```js
+new URLSearchParams({
+  "id": "626f96aa-7397-401a-b419-3fabd4b81445"
+});
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "profile": {
+    "id": string,
+    "approved": boolean,
+    "created": string,
+    "phone": string,
+    "photoId": string,
+    "birthDate": string,
+    "aboutMe": string,
+    "github": string,
+    "linkedIn": string,
+    "studentId": string,
+    "major": string,
+    "status": string,
+    "statusFileId": string
+  },
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - If id is not specified in the request, the returned information will be of the current user.
+ - The id, if specified, must be the user id of a student.
+ - if the id is not specified, the current user must be a student.
+
+**History:**
+ - [24/08/2025] - Added in [PR-10](https://github.com/Yet-Another-Software-Team/ku-work/pull/10)
+
+### **POST** `/students/approve`
+
+Used to approve a student.
+
+**Request**  
+**Content Type:** `application/json`  
+**Data constraints:**
+```ts  
+{  
+  "id": string[0..128],
+}
+```
+**Data example**
+```json
+{
+  "id": "626f96aa-7397-401a-b419-3fabd4b81445"
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "message": string
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - Current user must be an [admin](#get-admin).
+ - The user id in the request must be of a student user.
+ - On success, `message` will always be `ok`.
+
+**History:**
+ - [24/08/2025] - Added in [PR-11](https://github.com/Yet-Another-Software-Team/ku-work/pull/11)
+
+## Job
+
+### **GET** `/job`
+
+Used to retrieve jobs.
+
+**Request**  
+**Content Type:** `application/x-www-form-urlencoded`  
+**Data constraints:**
+```ts  
+{  
+  "limit":      uint[0..=128] = 32,
+  "offset":     uint = 0,
+  "keyword":    ?string[0..256],
+  "jobtype":    ?string[0..32][0..5],
+  "experience": ?string[0..32][0..5],
+  "minsalary":  uint = 0,
+  "maxsalary":  uint = 2147483647,
+  "open":       ?boolean,
+  "companyId":  ?string[0..64]
+}
+```
+**Data example**
+```js
+new URLSearchParams({
+  "keyword": "nice"
+})
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "jobs": [
+    {
+      "id":             uint,
+      "createdAt":      string,
+      "name":           string,
+      "companyId":      string,
+      "position":       string,
+      "duration":       string,
+      "description":    string,
+      "location":       string,
+      "jobType":        string,
+      "experienceType": string,
+      "minSalary":      uint,
+      "maxSalary":      uint,
+      "approved":       boolean,
+      "open":           boolean
+    }
+  ]
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - If `companyId` is not specified in the request, `open` will be treated as `true`.
+
+**History:**
+ - [23/08/2025] - Added in [PR-8](https://github.com/Yet-Another-Software-Team/ku-work/pull/8)
+
+### **POST** `/job`
+
+Used to create a job.
+
+**Request**  
+**Content Type:** `application/json`  
+**Data constraints:**
+```ts  
+{
+  "name":         string[0..128],
+  "position":     string[0..128],
+  "duration":     string[0..128],
+  "description":  string[0..16384],
+  "location":     string[0..128],
+  "jobtype":      string('fulltime', 'parttime', 'contract', 'casual', 'internship'),
+  "experience":   string('newgrad', 'junior', 'senior', 'manager', 'internship'),
+  "minsalary":    uint,
+  "maxsalary":    uint,
+  "open":         boolean
+}
+```
+**Data example**
+```json
+{  
+  "name": "IT",  
+  "position": "it",  
+  "duration": "forever",  
+  "description": "it position",  
+  "location": "thailand",  
+  "jobType": "casual",  
+  "experienceType": "newgrad",  
+  "minSalary": 1,  
+  "maxSalary": 1,  
+  "open": false  
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "id": string
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - Current user must be an [admin](#get-admin).
+ - Current user must be a company.
+
+**History:**
+ - [21/08/2025] - Added in [PR-3](https://github.com/Yet-Another-Software-Team/ku-work/pull/3)
+
+### **PATCH** `/job`
+
+Used to edit a job.
+
+**Request**  
+**Content Type:** `application/json`  
+**Data constraints:**
+```ts  
+{
+  "id":           uint,
+  "name":         ?string[0..128],
+  "position":     ?string[0..128],
+  "duration":     ?string[0..128],
+  "description":  ?string[0..16384],
+  "location":     ?string[0..128],
+  "jobtype":      ?string('fulltime', 'parttime', 'contract', 'casual', 'internship'),
+  "experience":   ?string('newgrad', 'junior', 'senior', 'manager', 'internship'),
+  "minsalary":    ?uint,
+  "maxsalary":    ?uint,
+  "open":         ?boolean
+}
+```
+**Data example**
+```json
+{
+  "id": 1,
+  "name": "IT",  
+  "position": "it",  
+  "duration": "forever",  
+  "description": "it position",  
+  "location": "thailand",  
+  "jobType": "casual",  
+  "experienceType": "newgrad",  
+  "minSalary": 1,  
+  "maxSalary": 1,  
+  "open": false  
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "message": string
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - Current user must be the creator of the job whoose job id is the same as the one provided.
+ - On success, message will always be `job updated successfully`.
+
+**History:**
+ - [23/08/2025] - Added in [PR-19](https://github.com/Yet-Another-Software-Team/ku-work/pull/19)
+
+
+### **POST** `/job/approve`
+
+Used to approve a job.
+
+**Request**  
+**Content Type:** `application/json`  
+**Data constraints:**
+```ts  
+{
+  "id": uint
+}
+```
+**Data example**
+```json
+{
+  "id": 1
+}
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "message": string
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - Current user must be an [admin](#get-admin).
+ - On success, message will always be `ok`.
+
+**History:**
+ - [23/08/2025] - Added in [PR-19](https://github.com/Yet-Another-Software-Team/ku-work/pull/19)
+
+
+### **POST** `/job/apply`
+
+Used to apply to a job.
+
+**Request**  
+**Content Type:** `form/multi-part`  
+**Data constraints:**
+```ts  
+{
+  "id": uint,
+  "phone": ?string[0..20],
+  "email": ?string[0..128],
+  "files": File[0..2]
+}
+```
+**Data example**
+```js
+const formData = new FormData();
+formData.append("id", 1);
+formData.append("email", "gtruggian4@nymag.com");
+formData.append("phone", "9499336375");
+formData.append("files", firstFileInput.value);
+formData.append("files", secondFileInput.value);
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "id": uint
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - User must be a student.
+
+**History:**
+ - [6/09/2025] - Added in [PR-21](https://github.com/Yet-Another-Software-Team/ku-work/pull/21)
+
+## Company
+
+
+### **PATCH** `/company`
+
+Used to edit company profile.
+
+**Request**  
+**Content Type:** `form/multi-part`  
+**Data constraints:**
+```ts  
+{
+  "phone": ?string[0..20],
+  "address": ?string[0..512],
+  "city": ?string[0..128],
+  "country": ?string[0..128],
+  "photo": ?File,
+  "banner": ?File
+}
+```
+**Data example**
+```js
+const formData = new FormData();
+formData.append("phone", "9499336375");
+formData.append("banner", bannerInput.value);
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "message": string
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - User must be a company.
+ - On success, message will always be `ok`.
+
+**History:**
+ - [13/09/2025] - Added in [PR-26](https://github.com/Yet-Another-Software-Team/ku-work/pull/26)
+
+
+### **GET** `/company`
+
+Used retrieve company profile.
+
+**Request**  
+**Content Type:** `application/x-www-form-urlencoded`  
+**Data constraints:**
+```ts  
+{
+  "id": ?string[0..64],
+}
+```
+**Data example**
+```js
+new URLSearchParams({
+  "id": "626f96aa-7397-401a-b419-3fabd4b81445"
+});
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{
+  "id": string,
+  "created": string,
+  "email": string,
+  "phone": string,
+  "photoId": string,
+  "bannerId": string,
+  "address": string,
+  "city": string,
+  "country": string
+}
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - If the id is specified in the request, it will return the company information corresponding to the specified id.
+   Otherwise, it will return the company information of the current user.
+
+**History:**
+ - [13/09/2025] - Added in [PR-26](https://github.com/Yet-Another-Software-Team/ku-work/pull/26)
