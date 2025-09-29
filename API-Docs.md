@@ -46,7 +46,7 @@ Used to login an admin user via username and password.
 **Notes:**
  - On success, the refresh token will be put in cookie `refresh_token`.
  - On success, `isStudent` will always be `false`.
- - On success, `isCompany` will always be `true`.
+ - On success, `isCompany` will always be `false`.
 
 **History:**
  - [09/09/2025] - Added in [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
@@ -224,8 +224,8 @@ Used to refresh the tokens with a refresh token.
 {  
   "token":         string,
   "username":      string,
-  "is_student":    boolean,
-  "is_company":    boolean,
+  "isStudent":     boolean,
+  "isCompany":     boolean,
 }
 ```
 **Notes:**
@@ -477,7 +477,7 @@ new URLSearchParams({
   "profile": {
     "id": string,
     "approved": boolean,
-    "created": string,
+    "createdAt": string,
     "phone": string,
     "photoId": string,
     "birthDate": string,
@@ -670,7 +670,7 @@ Used to create a job.
 }
 ```
 **Notes:**
- - Current user must be an [admin](#get-admin).
+ - User must be [authenticated](#get-protected).
  - Current user must be a company.
 
 **History:**
@@ -903,7 +903,7 @@ new URLSearchParams({
 ```ts  
 {
   "id": string,
-  "created": string,
+  "createdAt": string,
   "email": string,
   "phone": string,
   "photoId": string,
