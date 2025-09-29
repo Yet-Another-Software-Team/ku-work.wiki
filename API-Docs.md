@@ -598,7 +598,12 @@ new URLSearchParams({
       "minSalary":      uint,
       "maxSalary":      uint,
       "approved":       boolean,
-      "open":           boolean
+      "open":           boolean,
+
+      // Extra statistics, see notes
+      "pending":        int,
+      "accepted":       int,
+      "rejected":       int
     }
   ]
 }
@@ -613,9 +618,12 @@ new URLSearchParams({
 ```
 **Notes:**
  - If `companyId` is not specified in the request, `open` will be treated as `true`.
+ - Only returns approved jobs
+ - If user is a company, extra statistics are returned.
 
 **History:**
  - [23/08/2025] - Added in [PR-8](https://github.com/Yet-Another-Software-Team/ku-work/pull/8)
+ - [29/09/2025] - Added extra statistics for company in [PR-32](https://github.com/Yet-Another-Software-Team/ku-work/pull/32)
 
 ### **POST** `/job`
 
@@ -827,6 +835,66 @@ formData.append("files", secondFileInput.value);
 
 **History:**
  - [6/09/2025] - Added in [PR-21](https://github.com/Yet-Another-Software-Team/ku-work/pull/21)
+
+### **GET** `/job/application`
+
+Used to retrieve job applications.
+
+**Request**  
+**Content Type:** `application/x-www-form-urlencoded`  
+**Data constraints:**
+```ts  
+{  
+  "limit":  uint[0..=64] = 0,
+  "offset": uint = 0,
+  "id":     ?uint,
+}
+```
+**Data example**
+```js
+new URLSearchParams({
+  "limit": 64
+})
+```
+**On Success**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+[
+  {
+    "id":        uint,
+    "createdAt": string,
+    "jobId":     uint,
+    "userId":    string,
+    "phone":     string,
+    "email":     string,
+    "status":    string,
+    "files":    [
+      "id":        string,
+      "createdAt": string,
+      "userId":    string,
+      "fileType":  string,
+      "category":  string
+    ]
+  }
+]
+```
+**On Error**  
+**Content-Type:** `application/json`  
+**Data constraints:**  
+```ts  
+{  
+  "error": string
+}
+```
+**Notes:**
+ - User must be [authenticated](#get-protected).
+ - If `id` is given, the details for that job application will be returned.
+ - If `id` is not given and the user is a company, the list of applications made for jobs posted by the company will be returned.
+ - If `id` is not given and the user is a student, the list of job applications submitted by that student will be returned.
+
+**History:**
+ - [29/09/2025] - Added in [PR-32](https://github.com/Yet-Another-Software-Team/ku-work/pull/32)
 
 ## Company
 
