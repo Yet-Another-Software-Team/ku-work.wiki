@@ -889,7 +889,7 @@ new URLSearchParams({
 ```
 **Notes:**
  - User must be [authenticated](#get-protected).
- - If `id` is given, the details for that job application will be returned.
+ - If `id` is given, the list of job applications for the job whoose id is `id` will be returned.
  - If `id` is not given and the user is a company, the list of applications made for jobs posted by the company will be returned.
  - If `id` is not given and the user is a student, the list of job applications submitted by that student will be returned.
 
