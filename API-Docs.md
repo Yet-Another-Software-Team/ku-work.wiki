@@ -69,7 +69,9 @@ Used to register a company account with specified profile information.
   "city":     string[0..100],
   "country":  string[0..100],
   "photo":    File,
-  "banner":   File
+  "banner":   File,
+  "about"     string[0..16384],
+  "site":     string[0..100]
 }
 ```
 **Data example**
@@ -84,6 +86,8 @@ formData.append("city", "Bangkok");
 formData.append("country", "Thailand");
 formData.append("photo", photoFileInput.value);
 formData.append("banner", bannerFileInput.value);
+formData.append("about", "We do mining operations");
+formData.append("site", "https://hartmannllc.co.th");
 ```
 **On Success**  
 **Content-Type:** `application/json`  
@@ -112,6 +116,7 @@ formData.append("banner", bannerFileInput.value);
 
 **History:**
  - [09/09/2025] - Added in [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
+ - [1/10/2025] - Added about and site in [PR-38](https://github.com/Yet-Another-Software-Team/ku-work/pull/38)
 
 ### **POST** `/company/login`
 
@@ -487,7 +492,10 @@ new URLSearchParams({
     "studentId": string,
     "major": string,
     "status": string,
-    "statusFileId": string
+    "statusFileId": string,
+    "firstName": string,
+    "lastName": string,
+    "email": string
   },
 }
 ```
@@ -507,6 +515,7 @@ new URLSearchParams({
 
 **History:**
  - [24/08/2025] - Added in [PR-10](https://github.com/Yet-Another-Software-Team/ku-work/pull/10)
+ - [1/10/2025] - Added first name, last name, and email in [PR-38](https://github.com/Yet-Another-Software-Team/ku-work/pull/38)
 
 ### **POST** `/students/approve`
 
@@ -599,6 +608,7 @@ new URLSearchParams({
       "maxSalary":      uint,
       "approved":       boolean,
       "open":           boolean,
+      "companyName"     string,
 
       // Extra statistics, see notes
       "pending":        int,
@@ -624,6 +634,7 @@ new URLSearchParams({
 **History:**
  - [23/08/2025] - Added in [PR-8](https://github.com/Yet-Another-Software-Team/ku-work/pull/8)
  - [29/09/2025] - Added extra statistics for company in [PR-32](https://github.com/Yet-Another-Software-Team/ku-work/pull/32)
+ - [1/10/2025] - Added company name in [PR-38](https://github.com/Yet-Another-Software-Team/ku-work/pull/38)
 
 ### **POST** `/job`
 
@@ -641,9 +652,9 @@ Used to create a job.
   "location":     string[0..128],
   "jobtype":      string('fulltime', 'parttime', 'contract', 'casual', 'internship'),
   "experience":   string('newgrad', 'junior', 'senior', 'manager', 'internship'),
-  "minsalary":    uint,
-  "maxsalary":    uint,
-  "open":         boolean
+  "minsalary":    uint = 0,
+  "maxsalary":    uint = 0,
+  "open":         boolean = false
 }
 ```
 **Data example**
@@ -847,7 +858,8 @@ Used to retrieve job applications.
 {  
   "limit":  uint[0..=64] = 0,
   "offset": uint = 0,
-  "id":     ?uint,
+  "jobId":  ?uint,
+  "id":     ?uint
 }
 ```
 **Data example**
@@ -869,6 +881,7 @@ new URLSearchParams({
     "phone":     string,
     "email":     string,
     "status":    string,
+    "username":  string,
     "files":    [
       "id":        string,
       "createdAt": string,
@@ -889,9 +902,10 @@ new URLSearchParams({
 ```
 **Notes:**
  - User must be [authenticated](#get-protected).
- - If `id` is given, the list of job applications for the job whoose id is `id` will be returned.
- - If `id` is not given and the user is a company, the list of applications made for jobs posted by the company will be returned.
- - If `id` is not given and the user is a student, the list of job applications submitted by that student will be returned.
+ - If `id` is given, all other parameters will be ignored and it will return the info for the job application whoose id is `id`.
+ - If `jobId` is given, the list of job applications for the job whoose id is `jobId` will be returned.
+ - If `jobId` is not given and the user is a company, the list of applications made for jobs posted by the company will be returned.
+ - If `jobId` is not given and the user is a student, the list of job applications submitted by that student will be returned.
 
 **History:**
  - [29/09/2025] - Added in [PR-32](https://github.com/Yet-Another-Software-Team/ku-work/pull/32)
@@ -908,12 +922,12 @@ Used to edit company profile.
 **Data constraints:**
 ```ts  
 {
-  "phone": ?string[0..20],
+  "phone":   ?string[0..20],
   "address": ?string[0..512],
-  "city": ?string[0..128],
+  "city":    ?string[0..128],
   "country": ?string[0..128],
-  "photo": ?File,
-  "banner": ?File
+  "photo":   ?File,
+  "banner":  ?File
 }
 ```
 **Data example**
@@ -970,15 +984,16 @@ new URLSearchParams({
 **Data constraints:**  
 ```ts  
 {
-  "id": string,
+  "id":        string,
   "createdAt": string,
-  "email": string,
-  "phone": string,
-  "photoId": string,
-  "bannerId": string,
-  "address": string,
-  "city": string,
-  "country": string
+  "email":     string,
+  "phone":     string,
+  "photoId":   string,
+  "bannerId":  string,
+  "address":   string,
+  "city":      string,
+  "country":   string
+  "name":      string
 }
 ```
 **On Error**  
@@ -993,6 +1008,8 @@ new URLSearchParams({
  - User must be [authenticated](#get-protected).
  - If the id is specified in the request, it will return the company information corresponding to the specified id.
    Otherwise, it will return the company information of the current user.
+ 
 
 **History:**
  - [13/09/2025] - Added in [PR-26](https://github.com/Yet-Another-Software-Team/ku-work/pull/26)
+ - [1/10/2025] - Added name in [PR-38](https://github.com/Yet-Another-Software-Team/ku-work/pull/38)
