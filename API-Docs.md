@@ -64,6 +64,7 @@ Used to register a company account with specified profile information.
   "username": string[0..256],
   "password": string[8..],
   "email":    string[0..100],
+  "website":  string[0..100],
   "phone":    string[0..20],
   "address":  string[0..200],
   "city":     string[0..100],
@@ -78,6 +79,7 @@ const formData = new FormData();
 formData.append("username", "Hartmann LLC");
 formData.append("password", "rS1|Ke#R");
 formData.append("email", "gtruggian4@nymag.com");
+formData.append("website", "https://example.com");
 formData.append("phone", "9499336375");
 formData.append("address", "3910 Scofield Pass");
 formData.append("city", "Bangkok");
@@ -112,6 +114,7 @@ formData.append("banner", bannerFileInput.value);
 
 **History:**
  - [09/09/2025] - Added in [PR-23](https://github.com/Yet-Another-Software-Team/ku-work/pull/23)
+ - [03/10/2025] - Add Website field in [PR-39](https://github.com/Yet-Another-Software-Team/ku-work/pull/39)
 
 ### **POST** `/company/login`
 
