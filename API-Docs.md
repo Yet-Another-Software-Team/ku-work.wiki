@@ -483,7 +483,7 @@ new URLSearchParams({
 {  
   "profile": {
     "id": string,
-    "approved": boolean,
+    "approvalStatus": string,
     "createdAt": string,
     "phone": string,
     "photoId": string,
@@ -518,6 +518,7 @@ new URLSearchParams({
 **History:**
  - [24/08/2025] - Added in [PR-10](https://github.com/Yet-Another-Software-Team/ku-work/pull/10)
  - [1/10/2025] - Added first name, last name, and email in [PR-38](https://github.com/Yet-Another-Software-Team/ku-work/pull/38)
+ - [5/10/2025] - Approved changed to Approval Status in [PR-36](https://github.com/Yet-Another-Software-Team/ku-work/pull/36)
 
 ### **POST** `/students/approve`
 
@@ -528,7 +529,8 @@ Used to approve a student.
 **Data constraints:**
 ```ts  
 {  
-  "id": string[0..128],
+  "id":      string[0..128],
+  "approve": boolean,
 }
 ```
 **Data example**
@@ -560,6 +562,7 @@ Used to approve a student.
 
 **History:**
  - [24/08/2025] - Added in [PR-11](https://github.com/Yet-Another-Software-Team/ku-work/pull/11)
+ - [5/10/2025] - Added `approve` parameter in [PR-36](https://github.com/Yet-Another-Software-Team/ku-work/pull/36)
 
 ## Job
 
@@ -572,15 +575,16 @@ Used to retrieve jobs.
 **Data constraints:**
 ```ts  
 {  
-  "limit":      uint[0..=128] = 32,
-  "offset":     uint = 0,
-  "keyword":    ?string[0..256],
-  "jobtype":    ?string[0..32][0..5],
-  "experience": ?string[0..32][0..5],
-  "minsalary":  uint = 0,
-  "maxsalary":  uint = 2147483647,
-  "open":       ?boolean,
-  "companyId":  ?string[0..64]
+  "limit":          uint[0..=128] = 32,
+  "offset":         uint = 0,
+  "keyword":        ?string[0..256],
+  "jobtype":        ?string[0..32][0..5],
+  "experience":     ?string[0..32][0..5],
+  "minsalary":      uint = 0,
+  "maxsalary":      uint = 2147483647,
+  "open":           ?boolean,
+  "companyId":      ?string[0..64],
+  "approvalStatus": string[0..64]
 }
 ```
 **Data example**
@@ -608,7 +612,7 @@ new URLSearchParams({
       "experienceType": string,
       "minSalary":      uint,
       "maxSalary":      uint,
-      "approved":       boolean,
+      "approvalStatus": string,
       "open":           boolean,
       "companyName"     string,
 
@@ -630,13 +634,16 @@ new URLSearchParams({
 ```
 **Notes:**
  - If `companyId` is not specified in the request, `open` will be treated as `true`.
- - Only returns approved jobs
+ - `companyId` can be specified as `self`, which means `companyId` is set to the current user's id.
+ - Unless current user is an admin or `companyId` is set to `self` or the current user id, only returns approved jobs
+ - If current user is an admin or `companyId` is set to `self` or the current user id, `approvalStatus` may be specified to filter for specific approval status
  - If user is a company, extra statistics are returned.
 
 **History:**
  - [23/08/2025] - Added in [PR-8](https://github.com/Yet-Another-Software-Team/ku-work/pull/8)
  - [29/09/2025] - Added extra statistics for company in [PR-32](https://github.com/Yet-Another-Software-Team/ku-work/pull/32)
  - [1/10/2025] - Added company name in [PR-38](https://github.com/Yet-Another-Software-Team/ku-work/pull/38)
+ - [5/10/2025] - Approved changed to Approval Status, admin or same company can fetch unapproved jobs in [PR-36](https://github.com/Yet-Another-Software-Team/ku-work/pull/36)
 
 ### **POST** `/job`
 
@@ -769,7 +776,8 @@ Used to approve a job.
 **Data constraints:**
 ```ts  
 {
-  "id": uint
+  "id":      uint,
+  "approve": boolean
 }
 ```
 **Data example**
@@ -800,6 +808,7 @@ Used to approve a job.
 
 **History:**
  - [23/08/2025] - Added in [PR-19](https://github.com/Yet-Another-Software-Team/ku-work/pull/19)
+ - [5/10/2025] - Added `approve` parameter in [PR-36](https://github.com/Yet-Another-Software-Team/ku-work/pull/36)
 
 
 ### **POST** `/job/apply`
