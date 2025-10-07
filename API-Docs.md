@@ -583,6 +583,7 @@ Used to retrieve jobs.
   "minsalary":      uint = 0,
   "maxsalary":      uint = 2147483647,
   "open":           ?boolean,
+  "id":             ?uint,
   "companyId":      ?string[0..64],
   "approvalStatus": string[0..64]
 }
