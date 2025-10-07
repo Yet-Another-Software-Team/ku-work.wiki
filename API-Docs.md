@@ -292,7 +292,7 @@ Used to retrieve the content of the file specified by fileID in the path.
 
 ## Mock
 
-### **GET** `/protected`
+### **[DEPRECATED]** **GET** `/protected` 
 
 Used test authenticated users only endpoints.
 
@@ -317,8 +317,9 @@ Used test authenticated users only endpoints.
 
 **History:**
  - [21/08/2025] - Added in [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
+ - [06/10/2025] - Removed in [PR-40](https://github.com/Yet-Another-Software-Team/ku-work/pull/40)
 
-### **GET** `/admin`
+### **[DEPRECATED]** **GET** `/admin` 
 
 Used test admin-only endpoints.
 
@@ -344,6 +345,7 @@ Used test admin-only endpoints.
 
 **History:**
  - [21/08/2025] - Added in [PR-4](https://github.com/Yet-Another-Software-Team/ku-work/pull/4)
+ - [06/10/2025] - Removed in [PR-40](https://github.com/Yet-Another-Software-Team/ku-work/pull/40)
 
 ## Student
 
