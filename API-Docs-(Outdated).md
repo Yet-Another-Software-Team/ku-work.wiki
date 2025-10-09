@@ -1,4 +1,5 @@
 # **API Documentation**
+## This Documentation is Outdated, Since [Swagger Implementation](https://github.com/Yet-Another-Software-Team/ku-work/pull/43). DO not use this documentation for reference.
 
 Collection of Implemented APIs and their usage.
 
