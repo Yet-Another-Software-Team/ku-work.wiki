@@ -3,6 +3,7 @@
 - [[Mockup UI]]
 - [[Coding Guidelines]]
 - [[Team Charter]]
+- [[Architecture Document]]
 
 
 ## Outdated Documents
