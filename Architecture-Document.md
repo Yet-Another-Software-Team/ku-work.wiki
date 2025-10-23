@@ -93,7 +93,7 @@ This document provides a architecture overview of this software. Use this to und
 ##### Figure 1: Backend Architecture
 
 ![ER Diagram](./figures/er-diagram.png)
-##### Figure 2: Entity Relationship Diagram
+##### Figure 2: Entity Relationship Diagram (PostgreSQL)
 
 ---
 
