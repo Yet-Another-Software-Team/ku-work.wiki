@@ -1,0 +1,126 @@
+---
+config:
+  layout: elk
+---
+erDiagram
+    users {
+        string ID PK "uuid"
+        datetime CreatedAt
+        datetime UpdatedAt
+        datetime DeletedAt
+        string Username "unique"
+        string UserType "unique"
+        string PasswordHash
+    }
+    companies {
+        string UserID PK, FK "uuid"
+        datetime CreatedAt
+        string Email
+        string Website
+        string Phone
+        string PhotoID FK "uuid"
+        string BannerID FK "uuid"
+        string AboutUs
+        string Address
+        string City
+        string Country
+    }
+    students {
+        string UserID PK, FK "uuid"
+        string ApprovalStatus
+        datetime CreatedAt
+        string Phone
+        string PhotoID FK "uuid"
+        date BirthDate
+        string AboutMe
+        string GitHub
+        string LinkedIn
+        string StudentID
+        string Major
+        string StudentStatus
+        string StudentStatusFileID FK "uuid"
+    }
+    admins {
+        string UserID PK, FK "uuid"
+    }
+    jobs {
+        int ID PK
+        datetime CreatedAt
+        string Name
+        string CompanyID FK "uuid"
+        string Position
+        string Duration
+        string Description
+        string Location
+        string JobType
+        string Experience
+        int MinSalary
+        int MaxSalary
+        string ApprovalStatus
+        bool IsOpen
+    }
+    job_applications {
+        int JobID PK, FK
+        string UserID PK, FK "uuid"
+        datetime CreatedAt
+        string ContactPhone
+        string ContactEmail
+        string Status
+    }
+    files {
+        string ID PK "uuid"
+        datetime CreatedAt
+        datetime UpdatedAt
+        string UserID FK "uuid"
+        string FileType
+        string Category
+    }
+    refresh_tokens {
+        int ID PK
+        string UserID FK "uuid"
+        string TokenSelector "unique"
+        string Token "unique"
+        datetime ExpiresAt
+        datetime RevokedAt
+    }
+    revoked_jwts {
+        int ID PK
+        string JTI "unique"
+        string UserID FK "uuid"
+        datetime ExpiresAt
+        datetime RevokedAt
+    }
+    audits {
+        int ID PK
+        string ActorID
+        datetime CreatedAt
+        string Action
+        string Reason
+        string ObjectName
+        string ObjectID
+    }
+    google_o_auth_details {
+        string UserID PK, FK "uuid"
+        datetime CreatedAt
+        datetime UpdatedAt
+        datetime DeletedAt
+        string ExternalID
+        string FirstName
+        string LastName
+        string Email "unique"
+    }
+    users ||--|{ companies : "is a"
+    users ||--|{ students : "is a"
+    users ||--|{ admins : "is a"
+    users ||--|{ google_o_auth_details : "has"
+    users ||--o{ refresh_tokens : "has"
+    users ||--o{ revoked_jwts : "has"
+    users ||--o{ files : "owns"
+    companies ||--o{ jobs : "posts"
+    companies }o--|| files : "has photo"
+    companies }o--|| files : "has banner"
+    students ||--o{ job_applications : "applies to"
+    students }o--|| files : "has photo"
+    students }o--|| files : "has status file"
+    jobs ||--o{ job_applications : "has"
+    job_applications }o--o{ files : "has"

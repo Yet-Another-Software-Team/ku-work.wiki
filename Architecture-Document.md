@@ -92,6 +92,9 @@ This document provides a architecture overview of this software. Use this to und
 ![Backend Architecture](./figures/class-diagram.png)
 ##### Figure 1: Backend Architecture
 
+![ER Diagram](./figures/er-diagram.png)
+##### Figure 2: Entity Relationship Diagram
+
 ---
 
 ## 4) Key Flows
