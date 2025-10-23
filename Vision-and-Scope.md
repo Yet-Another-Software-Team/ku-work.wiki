@@ -137,9 +137,9 @@ To create a user-friendly job board specifically for KU students that connects t
 
 ## 5. Design Diagram
 ### Domain Design Diagram
-![Domain Design Diagram](./domain-design-diagram.png)
+![Domain Design Diagram](./figures/domain-design-diagram.png)
 ### Use Case Diagram
-![Use Case Diagram](./usecase-diagram.png)
+![Use Case Diagram](./figures/usecase-diagram.png)
 
 ## 6. Estimated Timeline and Pricing
 - **Phase 1**: Understanding Needs & Designing the Website (2 weeks) - ฿200,000
