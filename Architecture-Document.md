@@ -66,8 +66,6 @@ This document provides a architecture overview of this software. Use this to und
   - AI Service: evaluates job/student submissions; updates status; writes audit; notifies via email; runs long tasks async.
   - Email Service: abstracts providers, enforces timeouts, logs outcomes to DB.
   - File Utilities: type/size validation, image metadata cleaning, safe serving.
-  ![Top level backend Architecture](./figures/top-level-backend-architecture.png)
-  Figure 1: Top level backend Architecture
 
 - Persistence
   - ORM models for Users/Admins/Companies/Students/Jobs/Applications/Files/Audits/MailLogs.
