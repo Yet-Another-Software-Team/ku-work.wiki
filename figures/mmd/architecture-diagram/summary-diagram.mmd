@@ -1,0 +1,20 @@
+classDiagram
+    class GormDB
+    class RedisClient
+
+    class Database
+    class Handlers
+    class Services
+    class Middlewares
+
+    Database ..> GormDB : provides connection
+    Database ..> RedisClient : provides connection
+
+    Services --> GormDB : uses
+    Handlers --> GormDB : uses
+    Middlewares ..> GormDB : uses
+
+    Handlers --> Services : uses
+    Services --> Services : AIService uses EmailService
+
+    Middlewares ..> RedisClient : uses

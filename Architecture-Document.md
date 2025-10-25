@@ -89,11 +89,66 @@ This document provides a architecture overview of this software. Use this to und
   - Middleware: route guards for auth, admin, company, student, and viewer roles.
   - Pages/layouts/components: job board with infinite scroll and filters, dashboards, registration flows, profile editing; UI via @nuxt/ui.
 
-![Backend Architecture](./figures/class-diagram.png)
-##### Figure 1: Backend Architecture
 
-![ER Diagram](./figures/er-diagram.png)
-##### Figure 2: Entity Relationship Diagram (PostgreSQL)
+### Backend Architecture
+
+<div>
+    <img src="./figures/architecture-diagram/summary-diagram.png" alt="Summary Backend Architecture">
+    <br>
+    <p style="text-align: center; width: 100%;">
+        Figure 1.1: Summary Backend Architecture
+    </p>
+</div>
+
+<div>
+    <img src="./figures/architecture-diagram/db-component-diagram.png" alt="Database Component Architecture">
+    <br>
+    <p style="text-align: center; width: 100%;">
+        Figure 1.2: Database Component Architecture
+    </p>
+</div>
+
+<div>
+    <img src="./figures/architecture-diagram/middlewares-component-diagram.png" alt="Middlewares Component Architecture">
+    <br>
+    <p style="text-align: center; width: 100%;">
+        Figure 1.3: Middlewares Component Architecture
+    </p>
+</div>
+
+<div>
+    <img src="./figures/architecture-diagram/services-component-diagram.png" alt="Services Component Architecture">
+    <br>
+    <p style="text-align: center; width: 100%;">
+        Figure 1.4: Services Component Architecture
+    </p>
+</div>
+
+<div>
+    <img src="./figures/architecture-diagram/handlers-component-diagram.png" alt="Handlers Component Architecture">
+    <br>
+    <p style="text-align: center; width: 100%;">
+        Figure 1.5: Handlers Component Architecture
+    </p>
+</div>
+
+<div>
+    <img src="./figures/architecture-diagram/full-class-diagram.png" alt="Full Backend Architecture">
+    <br>
+    <p style="text-align: center; width: 100%;">
+        Figure 1.6: Overall Backend Architecture
+    </p>
+</div>
+
+### Entity Relationship
+
+<div>
+    <img src="./figures/er-diagram.png" alt="Entity Relationship Diagram">
+    <br>
+    <p style="text-align: center; width: 100%;">
+        Figure 2: Entity Relationship Diagram (PostgreSQL)
+    </p>
+</div>
 
 ---
 

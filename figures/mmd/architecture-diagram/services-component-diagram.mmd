@@ -1,0 +1,20 @@
+classDiagram
+    class GormDB
+    namespace Services {
+      class AIService {
+        -DB: *gorm.DB
+        -AI: ai.ApprovalAI
+        -emailService: *EmailService
+        +NewAIService(DB, emailService) (*AIService, error)
+        +AutoApproveJob(job)
+        +AutoApproveStudent(student)
+      }
+      class EmailService {
+        -provider: email.EmailProvider
+        +NewEmailService(DB) (*EmailService, error)
+        +SendTo(target, subject, content) error
+      }
+    }
+    AIService --> GormDB : uses
+    AIService --> EmailService : depends on
+    EmailService --> GormDB : uses

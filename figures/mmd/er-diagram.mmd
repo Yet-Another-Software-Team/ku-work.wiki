@@ -83,13 +83,6 @@ erDiagram
         datetime ExpiresAt
         datetime RevokedAt
     }
-    revoked_jwts {
-        int ID PK
-        string JTI "unique"
-        string UserID FK "uuid"
-        datetime ExpiresAt
-        datetime RevokedAt
-    }
     audits {
         int ID PK
         string ActorID
@@ -114,7 +107,6 @@ erDiagram
     users ||--|{ admins : "is a"
     users ||--|{ google_o_auth_details : "has"
     users ||--o{ refresh_tokens : "has"
-    users ||--o{ revoked_jwts : "has"
     users ||--o{ files : "owns"
     companies ||--o{ jobs : "posts"
     companies }o--|| files : "has photo"

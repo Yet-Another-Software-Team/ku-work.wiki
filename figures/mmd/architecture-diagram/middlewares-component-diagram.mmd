@@ -1,0 +1,21 @@
+classDiagram
+    class GormDB
+    class RedisClient
+    namespace Middlewares {
+      class AuthMiddleware {
+        +AuthMiddlewareWithDB(jwtSecret, db, redis) gin.HandlerFunc
+      }
+      class CorsMiddleware {
+        +SetupCORS() cors.Config
+      }
+      class PermissionMiddleware {
+        +AdminPermissionMiddleware(db) gin.HandlerFunc
+      }
+      class RateLimiterMiddleware {
+        +RateLimiterWithLimits(redisClient, minuteLimit, hourLimit) gin.HandlerFunc
+      }
+    }
+    AuthMiddleware ..> GormDB : checks user
+    AuthMiddleware ..> RedisClient : checks JWT Blacklist
+    PermissionMiddleware ..> GormDB : checks user role
+    RateLimiterMiddleware ..> RedisClient : stores rate limits

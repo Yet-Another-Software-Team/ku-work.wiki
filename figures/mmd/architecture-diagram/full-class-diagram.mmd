@@ -110,32 +110,9 @@ classDiagram
                 +SendTo(target, subject, content) error
             }
         }
-        namespace Helper {
-            class CommonHelper {
-                +GetRole(userID, db) Role
-                +GetUsername(userID, role, db) string
-                +CleanupExpiredTokens(db) error
-                +CleanupExpiredRevokedJWTs(db) error
-            }
-            class CookieHelper {
-                +GetCookieSecure() bool
-                +GetCookieSameSite() http.SameSite
-            }
-            class PasswordHelper {
-                +HashPassword(password) (string, error)
-                +VerifyPassword(password, encodedHash) (bool, error)
-            }
-            class Scheduler {
-                +NewScheduler(ctx) *Scheduler
-                +AddTask(name, interval, fn)
-                +Start()
-                +Stop()
-                +Wait()
-            }
-        }
         namespace Middlewares {
             class AuthMiddleware {
-                +AuthMiddlewareWithDB(jwtSecret, db) gin.HandlerFunc
+                +AuthMiddlewareWithDB(jwtSecret, db, redis) gin.HandlerFunc
             }
             class CorsMiddleware {
                 +SetupCORS() cors.Config
@@ -171,10 +148,10 @@ classDiagram
         AIService --> GormDB
         AIService --> EmailService
         EmailService --> GormDB
-        CommonHelper ..> GormDB
         DBConnection --> GormDB
         Redis --> RedisClient
 
         AuthMiddleware ..> GormDB
+        AuthMiddleware ..> RedisClient
         PermissionMiddleware ..> GormDB
         RateLimiterMiddleware ..> RedisClient
