@@ -1,23 +1,22 @@
 classDiagram
     class GormDB
     class RedisClient
-
-    class Database
     class Handlers
-    class Services
-    class Repository
     class Middlewares
-
-    Database ..> GormDB : provides connection
-    Database ..> RedisClient : provides connection
-
-    Handlers --> Services : uses
-    Services --> Repository : uses
-    
-    Middlewares ..> Repository : uses
-
-    Handlers --> Services : uses
-    Services --> Services : uses
-
-    Repository --> GormDB : uses
-    Repository --> RedisClient : uses
+    class Services
+    class Repository {<<interface>>}
+    class GormRepository
+    class RedisRepository
+    class Providers
+    class Database
+    Database ..> GormDB
+    Database ..> RedisClient
+    Middlewares --> Services
+    Handlers --> Services
+    Services --> Services
+    Services --> Providers
+    Services --> Repository
+    GormRepository ..|> Repository
+    RedisRepository ..|> Repository
+    Repository --> GormDB
+    Repository --> RedisClient
