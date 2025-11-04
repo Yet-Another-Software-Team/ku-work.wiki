@@ -1,14 +1,20 @@
+---
+title: Top-level Architecture diagram
+config:
+  layout: elk
+---
 classDiagram
-    class GormDB
-    class RedisClient
+
     class Handlers
     class Middlewares
     class Services
     class Repository {<<interface>>}
+    class Providers
     class GormRepository
     class RedisRepository
-    class Providers
     class Database
+    class GormDB
+    class RedisClient
     Database ..> GormDB
     Database ..> RedisClient
     Middlewares --> Services
@@ -16,7 +22,7 @@ classDiagram
     Services --> Services
     Services --> Providers
     Services --> Repository
+    GormRepository --> GormDB
+    RedisRepository --> RedisClient
     GormRepository ..|> Repository
     RedisRepository ..|> Repository
-    Repository --> GormDB
-    Repository --> RedisClient
