@@ -1,0 +1,167 @@
+---
+title: Detailed Architecture Diagram
+config:
+    layout: elk
+---
+classDiagram
+
+    namespace Handlers {
+        class AdminHandler
+        class FileHandler
+        class CompanyHandler
+        class AuthenticationHandler
+        class JWTHandler
+        class StudentHandler
+        class JobHandler
+    }
+
+    namespace Middlewares {
+        class CORSMiddleware
+        class AuthMiddleware
+        class AccountActiveMiddleware
+        class PermissionMiddleware
+        class RatelimitMiddleware
+    }
+    
+    namespace Services {
+        class AdminService
+        class ApplicationService
+        class AuthService
+        class CompanyService
+        class FileServingService
+        class JobService
+        class JWTService
+        class JWTRevocationService
+        class PermissionService
+        class SchedulerService
+        class StudentService
+    }
+    
+    class FileService
+    
+    namespace EventServices {
+        class EventBus
+        class AIService
+        class EmailService
+    }
+    
+    namespace Repository {
+        class ApplicationRepository {<<interface>>}
+        class AuditRepository {<<interface>>}
+        class FileRepository {<<interface>>}
+        class JobRepository {<<interface>>}
+        class RefreshTokenRepository {<<interface>>}
+        class StudentRepository {<<interface>>}
+        class UserRepository {<<interface>>}
+        class RevocationRepository {<<interface>>}
+    }
+
+    namespace RedisRepository {
+        class RedisRevocationRepository
+        class RedisClient
+    }
+
+    namespace Providers {
+        class AIProvider {<<interface>>}
+        class DummyAIProvider
+        class OllamaProvider
+        class EmailProvider {<<interface>>}
+        class DummyEmailProvider
+        class SMTPProvider
+        class GoogleOAuthEmailProvider
+        class FileHandlingProvider {<<interface>>}
+        class GCSProvider
+        class LocalProvider        
+    }
+
+    namespace GormRepository {
+        class GormApplicationRepository
+        class GormAuditRepository
+        class GormFileRepository
+        class GormJobRepository
+        class GormRefreshTokenRepository
+        class GormStudentRepository
+        class GormUserRepository
+        class GormDB
+    }
+
+    AdminHandler --> AdminService
+    JobHandler --> ApplicationService
+    CompanyHandler --> CompanyService
+    CompanyHandler --> JobService
+    FileHandler --> FileServingService
+    AuthenticationHandler --> AuthService
+    JWTHandler --> JWTService
+    StudentHandler --> StudentService
+
+    AuthMiddleware --> JWTRevocationService
+    AccountActiveMiddleware --> PermissionService
+    PermissionMiddleware --> PermissionService
+    RatelimitMiddleware --> PermissionMiddleware
+
+    AdminService --> UserRepository
+
+    AIService --> UserRepository
+
+    ApplicationService --> ApplicationRepository
+    ApplicationService --> UserRepository
+
+    AuthService --> UserRepository
+    AuthService --> RevocationRepository
+
+    CompanyService --> UserRepository
+
+    EmailService --> AuditRepository
+    EmailService --> EmailProvider
+
+    AIService --> AIProvider
+    AIService --> AuditRepository
+
+    FileService --> FileRepository
+    FileService --> FileHandlingProvider
+
+    JobService --> JobRepository
+    JobService --> EventBus
+    
+    JWTService --> RevocationRepository
+    JWTService --> RefreshTokenRepository
+    JWTRevocationService --> RevocationRepository
+    
+    PermissionService --> UserRepository
+    
+    StudentService --> StudentRepository
+    StudentService --> FileService
+    StudentService --> EventBus
+    
+    EventBus --> AIService
+    EventBus --> EmailService
+    
+    GormApplicationRepository --> GormDB
+    GormAuditRepository --> GormDB
+    GormFileRepository --> GormDB
+    GormJobRepository --> GormDB
+    GormRefreshTokenRepository --> GormDB
+    GormStudentRepository --> GormDB
+    GormUserRepository --> GormDB
+    
+    RedisRevocationRepository --> RedisClient
+     
+    ApplicationRepository <|.. GormApplicationRepository
+    AuditRepository <|.. GormAuditRepository
+    FileRepository <|.. GormFileRepository
+    JobRepository <|.. GormJobRepository
+    RefreshTokenRepository <|.. GormRefreshTokenRepository
+    StudentRepository <|.. GormStudentRepository
+    UserRepository <|.. GormUserRepository
+    
+    RevocationRepository <|.. RedisRevocationRepository
+    
+    AIProvider <|.. DummyAIProvider
+    AIProvider <|.. OllamaProvider
+    
+    EmailProvider <|.. DummyEmailProvider
+    EmailProvider <|.. SMTPProvider
+    EmailProvider <|.. GoogleOAuthEmailProvider
+    
+    FileHandlingProvider <|.. LocalProvider
+    FileHandlingProvider <|.. GCSProvider

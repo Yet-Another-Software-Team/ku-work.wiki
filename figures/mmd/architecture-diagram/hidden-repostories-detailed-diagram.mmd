@@ -1,0 +1,158 @@
+---
+title: Detailed Architecture Diagram
+config:
+    layout: elk
+---
+classDiagram
+
+    namespace Handlers {
+        class AdminHandler
+        class FileHandler
+        class CompanyHandler
+        class AuthenticationHandler
+        class JWTHandler
+        class StudentHandler
+        class JobHandler
+    }
+
+    namespace Middlewares {
+        class CORSMiddleware
+        class AuthMiddleware
+        class AccountActiveMiddleware
+        class PermissionMiddleware
+        class RatelimitMiddleware
+    }
+    
+    namespace Services {
+        class AdminService
+        class ApplicationService
+        class AuthService
+        class CompanyService
+        class FileServingService
+        class JobService
+        class JWTService
+        class JWTRevocationService
+        class PermissionService
+        class SchedulerService
+        class StudentService
+        class FileService
+    }
+    
+    
+    namespace EventServices {
+        class EventBus
+        class AIService
+        class EmailService
+    }
+    
+    class Repository {<<interface>>}
+
+    namespace RedisRepository {
+        class RedisRevocationRepository
+        class RedisClient
+    }
+
+    namespace Providers {
+        class AIProvider {<<interface>>}
+        class DummyAIProvider
+        class OllamaProvider
+        class EmailProvider {<<interface>>}
+        class DummyEmailProvider
+        class SMTPProvider
+        class GoogleOAuthEmailProvider
+        class FileHandlingProvider {<<interface>>}
+        class GCSProvider
+        class LocalProvider        
+    }
+
+    namespace GormRepository {
+        class GormApplicationRepository
+        class GormAuditRepository
+        class GormFileRepository
+        class GormJobRepository
+        class GormRefreshTokenRepository
+        class GormStudentRepository
+        class GormUserRepository
+        class GormDB
+    }
+
+    AdminHandler --> AdminService
+    JobHandler --> ApplicationService
+    CompanyHandler --> CompanyService
+    CompanyHandler --> JobService
+    FileHandler --> FileServingService
+    AuthenticationHandler --> AuthService
+    JWTHandler --> JWTService
+    StudentHandler --> StudentService
+
+    AuthMiddleware --> JWTRevocationService
+    AccountActiveMiddleware --> PermissionService
+    PermissionMiddleware --> PermissionService
+    RatelimitMiddleware --> PermissionMiddleware
+
+    AdminService --> Repository
+
+    AIService --> Repository
+
+    ApplicationService --> Repository
+    ApplicationService --> Repository
+
+    AuthService --> Repository
+    AuthService --> Repository
+
+    CompanyService --> Repository
+
+    EmailService --> Repository
+    EmailService --> EmailProvider
+
+    AIService --> AIProvider
+    AIService --> Repository
+
+    FileService --> Repository
+    FileService --> FileHandlingProvider
+
+    JobService --> Repository
+    JobService --> EventBus
+    
+    JWTService --> Repository
+    JWTService --> Repository
+    JWTRevocationService --> Repository
+    
+    PermissionService --> Repository
+    
+    StudentService --> Repository
+    StudentService --> FileService
+    StudentService --> EventBus
+    
+    EventBus --> AIService
+    EventBus --> EmailService
+    
+    GormApplicationRepository --> GormDB
+    GormAuditRepository --> GormDB
+    GormFileRepository --> GormDB
+    GormJobRepository --> GormDB
+    GormRefreshTokenRepository --> GormDB
+    GormStudentRepository --> GormDB
+    GormUserRepository --> GormDB
+    
+    RedisRevocationRepository --> RedisClient
+     
+    Repository <|.. GormApplicationRepository
+    Repository <|.. GormAuditRepository
+    Repository <|.. GormFileRepository
+    Repository <|.. GormJobRepository
+    Repository <|.. GormRefreshTokenRepository
+    Repository <|.. GormStudentRepository
+    Repository <|.. GormUserRepository
+    
+    Repository <|.. RedisRevocationRepository
+    
+    AIProvider <|.. DummyAIProvider
+    AIProvider <|.. OllamaProvider
+    
+    EmailProvider <|.. DummyEmailProvider
+    EmailProvider <|.. SMTPProvider
+    EmailProvider <|.. GoogleOAuthEmailProvider
+    
+    FileHandlingProvider <|.. LocalProvider
+    FileHandlingProvider <|.. GCSProvider
